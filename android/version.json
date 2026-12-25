@@ -1,9 +1,9 @@
 {
-  "code": 515687,
+  "code": 515952,
   "name": "2026.12.25",
-  "built": "2026-12-25T02:47:17.249Z",
-  "size": 11318497,
-  "sha256": "75aae56fdbd73de8d305d7708f2b2be312d48b9422791fc0c6d1fb82407413c2",
-  "file": "nouvel-an-515687.apk",
-  "notes": "Le plan avec la voiture, les plats, alcools et goodies à trouver chaque jour, les sites soviétiques et le Belgrade brutaliste, une carte plus rapide et les itinéraires sans réseau."
+  "built": "2026-12-25T07:12:09.613Z",
+  "size": 11322593,
+  "sha256": "293c7c55837d3af23f05d075def77534e9ed320836c0b974b436839b6325925b",
+  "file": "nouvel-an-515952.apk",
+  "notes": "Les photos des nouveaux plats, alcools, sites soviétiques et de Belgrade : l'app les télécharge une seule fois, ouvre-la en wifi avant de partir. Carte plus fluide."
 }
