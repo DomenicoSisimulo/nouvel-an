@@ -14,7 +14,7 @@ Ce dossier est l'app du voyage, prête pour GitHub Pages. Une fois en ligne, cha
 - **iPhone** : ouvrez l'adresse dans **Safari**, touchez **Partager**, puis **Sur l'écran d'accueil**, puis **Ajouter**.
 - **Android** : l'app Android se télécharge sur la page [`android/`](android/) du site (l'adresse du site suivie de `android/`), à envoyer telle quelle au groupe. Elle se met ensuite à jour toute seule : à chaque nouvelle version publiée ici, elle propose **Mettre à jour**, vérifie le fichier, et Android l'installe par-dessus en gardant billets, cases et groupe. La première fois, Android demande d'autoriser l'app à installer sa mise à jour. À défaut, Chrome installe aussi l'app web : menu **⋮**, puis **Installer l'application**.
 
-Ouvrez l'app une première fois avec du wifi : elle enregistre tout sur le téléphone, environ 12 Mo, puis une soixantaine de photos de lieux, de rues et de plats, environ 10 Mo, prises une seule fois sur Wikimedia Commons. Ensuite, elle s'ouvre même en mode avion.
+Ouvrez l'app une première fois avec du wifi : elle enregistre tout sur le téléphone, photos comprises, environ 22 Mo. Ensuite, elle s'ouvre même en mode avion.
 
 Utilisez l'app installée plutôt que l'onglet Safari : sur iPhone, Safari peut effacer les données d'un site qu'on n'a pas ouvert depuis une semaine, dont les billets. Il ne le fait pas pour une app installée sur l'écran d'accueil.
 

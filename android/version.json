@@ -1,9 +1,9 @@
 {
-  "code": 517832,
+  "code": 518022,
   "name": "2026.12.26",
-  "built": "2026-12-26T14:32:00.277Z",
-  "size": 11326689,
-  "sha256": "fb404378b5e62f81d43918eb2930266ae7d5d55461791aa8dfad2115f35fc445",
-  "file": "nouvel-an-517832.apk",
-  "notes": "Une photo pour chaque bar, club, resto et kebab, téléchargée une seule fois : ouvre l'app avec du réseau avant de partir. Et un bouton pour y mettre les vôtres, visibles par le groupe seulement."
+  "built": "2026-12-26T17:42:29.258Z",
+  "size": 19368065,
+  "sha256": "7252668390149a3c8c4581e09b68dcbd3535889219c9a11a7fdf6f30495eb296",
+  "file": "nouvel-an-518022.apk",
+  "notes": "Toutes les photos sont maintenant dans l'app : plats, alcools, monuments, bars et restos. Plus rien à télécharger ensuite."
 }
