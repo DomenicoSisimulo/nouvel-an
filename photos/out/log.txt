@@ -4,3 +4,4 @@
 == search
 21s recherche faite, 91 photos a prendre
 45s, 91 photos
+arret open
