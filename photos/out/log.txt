@@ -1,0 +1,58 @@
+== open
+1s Control Club Bucharest : 21
+4s Club Control Bucuresti concert : 0
+6s Drugstore Beograd : 0
+8s Drugstore Belgrade club : 0
+9s Back in the USSR Tiraspol : 5
+11s Tiraspol cafe : 3
+13s Tiraspol bar : 0
+14s Carpe Diem Chisinau : 0
+16s Taifas restaurant : 2
+17s Beer House Chisinau : 0
+18s 429 attente=86382 https://api.openverse.org/v1/images/?q=Bucharest+old+town+restaurant+terrace&page_size=8&license=by%2Cby-sa%2C
+30s 429 attente=86370 https://api.openverse.org/v1/images/?q=Bucharest+old+town+restaurant+terrace&page_size=8&license=by%2Cby-sa%2C
+42s 429 attente=86358 https://api.openverse.org/v1/images/?q=Bucharest+old+town+restaurant+terrace&page_size=8&license=by%2Cby-sa%2C
+429 https://api.openverse.org/v1/images/?q=Bucharest+old+town+restaurant+terrace&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0%2Cpdm
+54s Bucharest old town restaurant terrace : rien recu
+56s 429 attente=86345 https://api.openverse.org/v1/images/?q=Sergiana+Brasov&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0
+68s 429 attente=86333 https://api.openverse.org/v1/images/?q=Sergiana+Brasov&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0
+80s 429 attente=86320 https://api.openverse.org/v1/images/?q=Sergiana+Brasov&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0
+429 https://api.openverse.org/v1/images/?q=Sergiana+Brasov&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0%2Cpdm
+92s Sergiana Brasov : rien recu
+93s 429 attente=86307 https://api.openverse.org/v1/images/?q=Hanul+Bran&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0%2Cpd
+105s 429 attente=86295 https://api.openverse.org/v1/images/?q=Hanul+Bran&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0%2Cpd
+117s 429 attente=86283 https://api.openverse.org/v1/images/?q=Hanul+Bran&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0%2Cpd
+429 https://api.openverse.org/v1/images/?q=Hanul+Bran&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0%2Cpdm
+130s Hanul Bran : rien recu
+131s 429 attente=86269 https://api.openverse.org/v1/images/?q=Brasov+bar&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0%2Cpd
+143s 429 attente=86257 https://api.openverse.org/v1/images/?q=Brasov+bar&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0%2Cpd
+155s 429 attente=86245 https://api.openverse.org/v1/images/?q=Brasov+bar&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0%2Cpd
+429 https://api.openverse.org/v1/images/?q=Brasov+bar&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0%2Cpdm
+167s Brasov bar : rien recu
+168s 429 attente=86232 https://api.openverse.org/v1/images/?q=Belgrade+cocktail+bar&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa
+180s 429 attente=86220 https://api.openverse.org/v1/images/?q=Belgrade+cocktail+bar&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa
+193s 429 attente=86208 https://api.openverse.org/v1/images/?q=Belgrade+cocktail+bar&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa
+429 https://api.openverse.org/v1/images/?q=Belgrade+cocktail+bar&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0%2Cpdm
+205s Belgrade cocktail bar : rien recu
+206s 429 attente=86194 https://api.openverse.org/v1/images/?q=Kafana+SFRJ&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0%2Cp
+218s 429 attente=86182 https://api.openverse.org/v1/images/?q=Kafana+SFRJ&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0%2Cp
+230s 429 attente=86170 https://api.openverse.org/v1/images/?q=Kafana+SFRJ&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0%2Cp
+429 https://api.openverse.org/v1/images/?q=Kafana+SFRJ&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0%2Cpdm
+242s Kafana SFRJ : rien recu
+243s 429 attente=86157 https://api.openverse.org/v1/images/?q=Bucharest+nightclub&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2
+256s 429 attente=86145 https://api.openverse.org/v1/images/?q=Bucharest+nightclub&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2
+268s 429 attente=86133 https://api.openverse.org/v1/images/?q=Bucharest+nightclub&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2
+429 https://api.openverse.org/v1/images/?q=Bucharest+nightclub&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0%2Cpdm
+280s Bucharest nightclub : rien recu
+281s 429 attente=86119 https://api.openverse.org/v1/images/?q=Chisinau+nightclub&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2C
+293s 429 attente=86107 https://api.openverse.org/v1/images/?q=Chisinau+nightclub&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2C
+trop tard https://api.openverse.org/v1/images/?q=Chisinau+nightclub&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0%2Cpdm
+305s Chisinau nightclub : rien recu
+trop tard https://api.openverse.org/v1/images/?q=kuvana+rakija&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0%2Cpdm
+306s kuvana rakija : rien recu
+trop tard https://api.openverse.org/v1/images/?q=teleca+corba&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0%2Cpdm
+307s teleca corba : rien recu
+trop tard https://api.openverse.org/v1/images/?q=prebranac&page_size=8&license=by%2Cby-sa%2Cby-nc%2Cby-nc-sa%2Ccc0%2Cpdm
+308s prebranac : rien recu
+309s recherche faite, 13 photos a prendre
+311s, 13 photos
