@@ -8,7 +8,7 @@ UA = 'nouvel-an-photos/1.0 (https://github.com/DomenicoSisimulo/nouvel-an)'
 API = 'https://commons.wikimedia.org/w/api.php'
 LOG = []
 STEP = sys.argv[1]
-END = time.time() + 170
+END = time.time() + 300
 T0 = time.time()
 def get(url, data=None, tries=4):
     for n in range(tries):
@@ -53,7 +53,8 @@ for a in range(0, len(names), 40):
         if not byname[n]: LOG.append('absent: ' + n)
 def openverse(q):
     body, _ = get('https://api.openverse.org/v1/images/?' + urllib.parse.urlencode({'q': q, 'page_size': 8, 'license': 'by,by-sa,by-nc,by-nc-sa,cc0,pdm'}))
-    time.sleep(3.2)
+    LOG.append('%ds %s : %s' % (time.time() - T0, q, 'rien recu' if not body else json.loads(body).get('result_count')))
+    time.sleep(1)
     out = []
     for r in (json.loads(body).get('results') or []) if body else []:
         out.append({'title': r.get('title') or '', 'src': r['url'], 'page': r.get('foreign_landing_url') or '', 'by': r.get('creator') or '', 'lic': ('CC ' + r['license'].upper() + ' ' + (r.get('license_version') or '')).strip() if r['license'] not in ('cc0', 'pdm') else {'cc0': 'CC0', 'pdm': 'Public domain'}[r['license']],

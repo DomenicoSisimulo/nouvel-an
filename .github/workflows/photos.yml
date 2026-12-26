@@ -1,8 +1,8 @@
 # Temporary: fetches freely licensed photos from Wikimedia Commons and Openverse into this branch, once.
-name: Photos libres 2
+name: Photos libres 3
 on:
   push:
-    branches: [photos2]
+    branches: [photos3]
 permissions:
   contents: write
 jobs:
@@ -14,7 +14,7 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for step in files search open; do
-            timeout 240 python3 photos/fetch.py $step || echo "arret $step" >> photos/out/log.txt
+          for step in open; do
+            timeout 420 python3 photos/fetch.py $step || echo "arret $step" >> photos/out/log.txt
             git add photos/out && git commit -q -m "Photos libres : $step" && git push -q || true
           done
