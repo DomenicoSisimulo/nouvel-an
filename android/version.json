@@ -1,9 +1,9 @@
 {
-  "code": 515952,
-  "name": "2026.12.25",
-  "built": "2026-12-25T07:12:09.613Z",
-  "size": 11322593,
-  "sha256": "293c7c55837d3af23f05d075def77534e9ed320836c0b974b436839b6325925b",
-  "file": "nouvel-an-515952.apk",
-  "notes": "Les photos des nouveaux plats, alcools, sites soviétiques et de Belgrade : l'app les télécharge une seule fois, ouvre-la en wifi avant de partir. Carte plus fluide."
+  "code": 517832,
+  "name": "2026.12.26",
+  "built": "2026-12-26T14:32:00.277Z",
+  "size": 11326689,
+  "sha256": "fb404378b5e62f81d43918eb2930266ae7d5d55461791aa8dfad2115f35fc445",
+  "file": "nouvel-an-517832.apk",
+  "notes": "Une photo pour chaque bar, club, resto et kebab, téléchargée une seule fois : ouvre l'app avec du réseau avant de partir. Et un bouton pour y mettre les vôtres, visibles par le groupe seulement."
 }
