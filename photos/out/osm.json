@@ -1,0 +1,4062 @@
+{
+ "version": 0.6,
+ "generator": "Overpass API via overpass-rust v.0.3.7",
+ "osm3s": {
+  "timestamp_osm_base": "2026-12-27T11:09:01Z",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+ },
+ "elements": [
+  {
+   "type": "node",
+   "id": 369821241,
+   "lat": 47.0252522,
+   "lon": 28.8277215,
+   "tags": {
+    "artist_name": "Alexandru Mihailovici Opekușin, rus. -Александр Михайлович Опекушин",
+    "artwork_type": "bust",
+    "description": "26 мая 1884 года в Кишинёве была увековечена память русского поэта А. С. Пушкина открытием обелиска в городском Александровском саду (ныне парк Стефана Великого). Надпись: «Здесь, лирой северной пустыни оглашая, скитался я…. 1820, 1821, 1822, и 1823",
+    "inscription": "Пушкину, 26 мая 1884 года",
+    "material": "metal",
+    "memorial": "bust",
+    "name": "Aleksandr Pușkin",
+    "name:de": "Alekander Puschkin",
+    "name:en": "Alexander Pushkin",
+    "name:ro": "Aleksandr Pușkin",
+    "name:ru": "Александр Пушкин",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 452652929,
+   "lat": 44.4783133,
+   "lon": 26.0742625,
+   "tags": {
+    "artist_name": "Eugen Ciucă",
+    "artwork_type": "sculpture",
+    "height": "11.30",
+    "material": "stone",
+    "name": "Coloana",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 502524099,
+   "lat": 44.4597383,
+   "lon": 26.0940808,
+   "tags": {
+    "addr:city": "București",
+    "addr:country": "RO",
+    "artwork_type": "bust",
+    "historic": "monument",
+    "name": "Constantin Brâncuși",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 559615174,
+   "lat": 44.4693187,
+   "lon": 26.0821928,
+   "tags": {
+    "artist_name": "A. Sobotka",
+    "artwork_type": "bust",
+    "material": "stone",
+    "name": "Sándor Petőfi",
+    "subject:wikidata": "Q81219",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 559616914,
+   "lat": 44.4688879,
+   "lon": 26.0820974,
+   "tags": {
+    "artist_name": "D. Lazăr;M. Coșan",
+    "artwork_type": "bust",
+    "material": "stone",
+    "name": "Johann Wolfgang von Goethe",
+    "subject:wikidata": "Q5879",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 690802733,
+   "lat": 44.4732814,
+   "lon": 26.0877887,
+   "tags": {
+    "addr:city": "București",
+    "addr:country": "RO",
+    "artist_name": "Gabriela Manole-Adoc",
+    "material": "steel",
+    "name": "Pescărușii",
+    "name:en": "Gulls",
+    "source": "local_knowledge",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 883514530,
+   "lat": 44.457031,
+   "lon": 26.091268,
+   "tags": {
+    "artist_name": "Emil Ludovic Gové",
+    "artwork_type": "sculpture",
+    "historic": "monument",
+    "name": "Monumentul Aerului",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 906031392,
+   "lat": 44.4464243,
+   "lon": 26.1156672,
+   "tags": {
+    "artist_name": "Teodor Burcă",
+    "artwork_type": "bust",
+    "is_in:city": "București",
+    "material": "bronze",
+    "name": "Tudor Vladimirescu",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 972981783,
+   "lat": 44.4381465,
+   "lon": 26.1164592,
+   "tags": {
+    "artwork_type": "bust",
+    "memorial": "statue",
+    "name": "Nicolae Bălcescu",
+    "tourism": "artwork",
+    "url": "http://marapopa.blogspot.ro/2013/04/aprilie-in-parcul-izvorul-rece.html"
+   }
+  },
+  {
+   "type": "node",
+   "id": 998425774,
+   "lat": 44.4311472,
+   "lon": 26.1133915,
+   "tags": {
+    "artist_name": "Dimitrie D. Mirea",
+    "artwork_type": "bust",
+    "material": "bronze",
+    "monument": "statue",
+    "name": "Anton Pann",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 998497584,
+   "lat": 44.4303363,
+   "lon": 26.1134706,
+   "tags": {
+    "artist_name": "Maria Grigorescu-Vasilovici",
+    "artwork_type": "bust",
+    "material": "bronze",
+    "monument": "statue",
+    "name": "Matei Basarab",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1015079732,
+   "lat": 44.4435451,
+   "lon": 26.1134837,
+   "tags": {
+    "artwork_type": "bust",
+    "is_in:city": "București",
+    "material": "bronze",
+    "name": "Alexandru Tatos",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1209422950,
+   "lat": 46.9839906,
+   "lon": 28.9385968,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Ștefan cel Mare și Sfânt",
+    "name:en": "Bust of Stephen the Great",
+    "name:ru": "Бюст Штефана чел Маре",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1227925581,
+   "lat": 44.4389812,
+   "lon": 26.0924193,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Iosif Sava",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1264138055,
+   "lat": 47.0483799,
+   "lon": 28.7814306,
+   "tags": {
+    "name": "Expoziția Sculpturală „Rugina & Co.”",
+    "name:ro": "Expoziția Sculpturală „Rugina & Co.”",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1668022229,
+   "lat": 44.4274569,
+   "lon": 26.1541321,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Ion Luca Caragiale",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1668626062,
+   "lat": 44.4280648,
+   "lon": 26.1700385,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Alexandru Ion Cuza",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1743399307,
+   "lat": 44.4433011,
+   "lon": 26.1490653,
+   "tags": {
+    "amenity": "fountain",
+    "artwork_type": "sculpture",
+    "name": "Lalele",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1758398703,
+   "lat": 47.0257257,
+   "lon": 28.8282691,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Mihai Eminescu",
+    "name:ru": "Михай Эминеску",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1758398705,
+   "lat": 47.0258077,
+   "lon": 28.8283716,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Bogdan Petriceicu Hașdeu",
+    "name:ru": "Богдан Петричейку Хашдеу",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1758399949,
+   "lat": 47.0258801,
+   "lon": 28.8284751,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Alecu Russo",
+    "name:ru": "Алеку Руссо",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1758400191,
+   "lat": 47.026149,
+   "lon": 28.8288574,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Gheorghe Asachi",
+    "name:ru": "Георге Асаки",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1758400314,
+   "lat": 47.0262307,
+   "lon": 28.828978,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Dimitrie Cantemir",
+    "name:ru": "Дмитрий Кантемир",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1758401642,
+   "lat": 47.0261194,
+   "lon": 28.8291481,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Nicolae Milescu Spătarul",
+    "name:ru": "Николай Милеску Спафарий",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1758401767,
+   "lat": 47.0260654,
+   "lon": 28.8287317,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Alexandru Donici",
+    "name:ru": "Александру Донич",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1758401770,
+   "lat": 47.0260424,
+   "lon": 28.8290116,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Constantin Stamati",
+    "name:ru": "Константин Стамати",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1758401940,
+   "lat": 47.0258382,
+   "lon": 28.8286969,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Alexandru Hâjdeu",
+    "name:ru": "Александру Хыждеу",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1758402023,
+   "lat": 47.0256799,
+   "lon": 28.8285027,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Vasile Alecsandri",
+    "name:ru": "Василе Александри",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1758404576,
+   "lat": 47.0255969,
+   "lon": 28.8283759,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Ion Creangă",
+    "name:ru": "Ион Крянгэ",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1758411944,
+   "lat": 47.0259619,
+   "lon": 28.8288937,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Constantin Negruzzi",
+    "name:ru": "Константин Негруцци",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1935442814,
+   "lat": 44.4675389,
+   "lon": 26.1475541,
+   "tags": {
+    "artist_name": "Ionel Stoicescu",
+    "artwork_type": "bust",
+    "material": "stone",
+    "name": "Ion Luca Caragiale",
+    "start_date": "2002",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1935442817,
+   "lat": 44.468126,
+   "lon": 26.146915,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "stone",
+    "name": "Ion Creangă",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1977859584,
+   "lat": 44.4344789,
+   "lon": 26.1163475,
+   "tags": {
+    "name": "Bustul lui Mircea Vulcănescu",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2155554009,
+   "lat": 44.4591523,
+   "lon": 26.0818698,
+   "tags": {
+    "artwork_type": "bust",
+    "inscription": "Nu văd România de astăzi ca pe o moștenire de la părinții noștri, ci ca pe o țară pe care am luat-o cu împrumut de la copiii noștri. Așa să ne ajute Dumnezeu. Mihai R",
+    "name": "Regele Mihai I al României",
+    "tourism": "artwork",
+    "website": "https://foursquare.com/v/piateta-regelui/50894cfee4b0ef1360362ed7/photos?openPhotoId=50b9f4d6e4b071d53002767b"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2382565628,
+   "lat": 44.4695825,
+   "lon": 26.0827332,
+   "tags": {
+    "artist_name": "Zoe Băicoianu",
+    "artwork_type": "bust",
+    "material": "stone",
+    "name": "Ion Luca Caragiale",
+    "subject:wikidata": "Q315132",
+    "subject:wikipedia": "en:Ion Luca Caragiale",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2382565629,
+   "lat": 44.4701795,
+   "lon": 26.0846143,
+   "tags": {
+    "artist_name": "Constanța Buzdugan",
+    "artwork_type": "bust",
+    "material": "stone",
+    "name": "Leonardo da Vinci",
+    "subject:wikidata": "Q762",
+    "subject:wikipedia": "en:Leonardo da Vinci",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2382565630,
+   "lat": 44.4702724,
+   "lon": 26.0835109,
+   "tags": {
+    "artist_name": "Constantin Baraschi",
+    "artwork_type": "bust",
+    "material": "stone",
+    "name": "Ludwig van Beethoven",
+    "subject:wikidata": "Q255",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2382565631,
+   "lat": 44.4688764,
+   "lon": 26.0802718,
+   "tags": {
+    "artist_name": "Iosif Fékete",
+    "artwork_type": "bust",
+    "material": "stone",
+    "name": "Mark Twain",
+    "subject:wikidata": "Q7245",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2382565632,
+   "lat": 44.4704346,
+   "lon": 26.0855503,
+   "tags": {
+    "artist_name": "Mihai Onofrei",
+    "artwork_type": "bust",
+    "image": "https://photos.app.goo.gl/thdnoWe43KLFPRvs5",
+    "material": "stone",
+    "name": "Mihai Ivanovici Glinka",
+    "subject:wikidata": "Q181885",
+    "subject:wikipedia": "en:Mikhail Glinka",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2382565634,
+   "lat": 44.4698489,
+   "lon": 26.0823651,
+   "tags": {
+    "artist_name": "M. Sulman, Vasiliu Falti",
+    "artwork_type": "bust",
+    "material": "stone",
+    "name": "Victor Hugo",
+    "subject:wikidata": "Q535",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2385829352,
+   "lat": 44.4429605,
+   "lon": 26.1041948,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Adrian Păunescu",
+    "tourism": "artwork",
+    "wheelchair": "limited"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2466911778,
+   "lat": 44.4291791,
+   "lon": 26.0599556,
+   "tags": {
+    "artwork_type": "bust",
+    "memorial": "artwork",
+    "name": "General Toma Lișcu",
+    "subject:wikidata": "Q12742388",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2486324771,
+   "lat": 44.4309944,
+   "lon": 26.1000256,
+   "tags": {
+    "fixme": "Is this really here?",
+    "name": "Horațiu",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2496554613,
+   "lat": 44.4326992,
+   "lon": 26.1040482,
+   "tags": {
+    "name": "Kilometrul 0",
+    "name:de": "Kilometer 0",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2497032517,
+   "lat": 44.4400159,
+   "lon": 26.0840984,
+   "tags": {
+    "artist_name": "Ion Georgescu",
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "General Alexandru Cernat",
+    "tourism": "artwork",
+    "wikidata": "Q18538426",
+    "wikipedia": "ro:Bustul generalului Alexandru Cernat din București"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2634651933,
+   "lat": 44.450912,
+   "lon": 26.094471,
+   "tags": {
+    "SIRUTA:code": "179141",
+    "addr:city": "București",
+    "addr:housenumber": "16",
+    "addr:postcode": "010639",
+    "addr:street": "Strada Vasile Alecsandri",
+    "codul_entității_muzeale": "7084103.0",
+    "email": "muzeul.storck@muzeulbucurestiului.ro",
+    "heritage": "2",
+    "heritage:operator": "lmi",
+    "name": "Colecția de Artă Plastica \"Fr. Storck și Cecilia Cutescu Storck\"",
+    "name:en": "\"Fr. Storck and Cecilia Cutescu Storck\" Fine Art Collection",
+    "opening_hours": "10:00-18:00; Mo,Tu closed",
+    "phone": "021/317.38.89",
+    "ref:RO:lmi": "B-II-m-B-18332",
+    "source": "INP",
+    "source:link": "http://date.gov.ro/dataset/ghidul-muzeelor-din-romania",
+    "start_date": "1951",
+    "tourism": "artwork",
+    "tourism_survey": "05.12.2013 11:37:34"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2634652015,
+   "lat": 44.421566,
+   "lon": 26.095684,
+   "tags": {
+    "SIRUTA:code": "179187",
+    "addr:city": "București",
+    "addr:housenumber": "36-38",
+    "addr:postcode": "040172",
+    "addr:street": "Strada 11 Iunie",
+    "codul_entității_muzeale": "5.162000016E10",
+    "name": "Colecția de Artă \"Ligia și Pompiliu Macovei\"",
+    "name:en": "\"Ligia and Pompiliu Macovei\" Fine Art Collection",
+    "opening_hours": "10:00-18:00; Mo closed",
+    "phone": "021/336.06.60, 317.06.06",
+    "source": "survey, field survey ( 2014 - 2016)",
+    "source:addr:street": "survey",
+    "source:link": "http://date.gov.ro/dataset/ghidul-muzeelor-din-romania",
+    "start_date": "2002",
+    "tourism": "artwork",
+    "tourism_survey": "03.09.2013 11:34:03"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3236859765,
+   "lat": 44.44458,
+   "lon": 26.0868181,
+   "tags": {
+    "addr:city": "București",
+    "addr:housenumber": "37",
+    "addr:postcode": "010704",
+    "addr:postcode:source": "Date de la Poșta Română, publicate sub Licența pentru Guvernare Deschisă v1.0 la http://date.gov.ro/organization/posta-romana",
+    "addr:street": "Calea Griviței",
+    "name:en": "White Creature",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3240842917,
+   "lat": 44.4689731,
+   "lon": 26.0852666,
+   "tags": {
+    "artist_name": "Oscar Han",
+    "artwork_type": "bust",
+    "material": "stone",
+    "name": "Alexandru Vlahuță",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3240842918,
+   "lat": 44.4804921,
+   "lon": 26.0841521,
+   "tags": {
+    "artist_name": "Vasiliu Falti",
+    "artwork_type": "bust",
+    "material": "stone",
+    "name": "Charles Darwin",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3240842919,
+   "lat": 44.4692843,
+   "lon": 26.0844197,
+   "tags": {
+    "artist_name": "Ion Irimescu",
+    "artwork_type": "bust",
+    "material": "stone",
+    "name": "Constantin Brâncuși",
+    "subject:wikidata": "Q153048",
+    "subject:wikipedia": "en:Constantin Brâncuși",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3240842921,
+   "lat": 44.4682425,
+   "lon": 26.0850402,
+   "tags": {
+    "artist_name": "Răzvan Paul Mihăescu",
+    "artwork_type": "bust",
+    "material": "stone",
+    "name": "Grigore Vieru",
+    "subject:wikidata": "Q684808",
+    "subject:wikipedia": "en:Grigore Vieru",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3240842924,
+   "lat": 44.470488,
+   "lon": 26.0821028,
+   "tags": {
+    "artist_name": "Mihai Onofrei",
+    "artwork_type": "bust",
+    "material": "stone",
+    "name": "Mihai Eminescu",
+    "subject:wikidata": "Q184935",
+    "subject:wikipedia": "en:Mihai Eminescu",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3240842925,
+   "lat": 44.4699221,
+   "lon": 26.0855326,
+   "tags": {
+    "artist_name": "Zoe Băicoianu",
+    "artwork_type": "bust",
+    "image": "https://photos.app.goo.gl/i6xoGHBdSWrTzjeU9",
+    "material": "stone",
+    "name": "Nicolae Grigorescu",
+    "subject:wikidata": "Q454321",
+    "subject:wikipedia": "en:Nicolae Grigorescu",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3240842927,
+   "lat": 44.4697625,
+   "lon": 26.0852878,
+   "tags": {
+    "artist_name": "Olga Porumbaru",
+    "artwork_type": "bust",
+    "image": "https://photos.app.goo.gl/ubKQ8ugmVJymffzT9",
+    "material": "stone",
+    "name": "Theodor Aman",
+    "subject:wikidata": "Q716808",
+    "subject:wikipedia": "en:Theodor Aman",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3240842929,
+   "lat": 44.4706169,
+   "lon": 26.0833475,
+   "tags": {
+    "artist_name": "Oscar Han",
+    "artwork_type": "bust",
+    "material": "stone",
+    "name": "William Shakespeare",
+    "subject:wikidata": "Q692",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3312317482,
+   "lat": 44.4355937,
+   "lon": 26.1216259,
+   "tags": {
+    "craft": "tiler",
+    "name": "Top mosaic"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3495777662,
+   "lat": 44.44385,
+   "lon": 26.1009476,
+   "tags": {
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4209436995,
+   "lat": 44.4291617,
+   "lon": 26.1625753,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Constantin Brâncuși",
+    "subject:wikidata": "Q153048",
+    "subject:wikipedia": "it:Constantin Brâncuși",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4281742600,
+   "lat": 44.4470913,
+   "lon": 26.0906663,
+   "tags": {
+    "artist_name": "Paul Vasilescu",
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Nichita Stănescu",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4472309593,
+   "lat": 44.4447858,
+   "lon": 26.079469,
+   "tags": {
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4515365210,
+   "lat": 47.0260035,
+   "lon": 28.8201076,
+   "tags": {
+    "addr:city": "Chișinău",
+    "addr:country": "MD",
+    "addr:district": "Municipiul Chișinău",
+    "addr:street": "Strada Serghei Lazo",
+    "artwork_type": "mural",
+    "description": "Protagonistul lucrării este Guliver acaparat de desene animate moderne.",
+    "name": "Pictura Murală Dolos #UnArtOraș",
+    "name:ro": "Pictura Murală Dolos #UnArtOraș",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4725631489,
+   "lat": 46.9995093,
+   "lon": 28.8179322,
+   "tags": {
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5113977722,
+   "lat": 44.4358211,
+   "lon": 26.0981619,
+   "tags": {
+    "addr:city": "București",
+    "artwork_type": "bust",
+    "inscription": "Mustafa Kemal Ataturk",
+    "material": "bronze",
+    "memorial": "bust",
+    "name": "Mustafa Kemal Atatürk",
+    "name:tr": "Mustafa Kemal Atatürk",
+    "subject:wikidata": "Q5152",
+    "tourism": "artwork",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5220024138,
+   "lat": 47.0869016,
+   "lon": 28.8647353,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Ștefan cel Mare și Sfânt",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5365335833,
+   "lat": 44.4387154,
+   "lon": 26.1200613,
+   "tags": {
+    "addr:city": "București",
+    "addr:housenumber": "128",
+    "addr:street": "Bulevardul Pache Protopopescu",
+    "artwork_type": "bust",
+    "inscription": "Monument Istoric",
+    "name": "Eleftherios Venizelos",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5776658313,
+   "lat": 44.4363797,
+   "lon": 26.0981583,
+   "tags": {
+    "addr:city": "București",
+    "name": "Umbrele in Pasajul Victoria",
+    "name:en": "Umbrellas in Pasajul Victoria",
+    "tourism": "artwork",
+    "tourism_1": "attraction",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5955732190,
+   "lat": 47.0231156,
+   "lon": 28.829336,
+   "tags": {
+    "artist_name": "Nicolae Morozov",
+    "artwork_type": "mural",
+    "name": "Covor Moldovenesc #UnPicDeLove",
+    "name:en": "Moldovan Carpet #UnPicDeLove",
+    "name:fr": "Tapis Moldave #UnPicDeLove",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5962810514,
+   "lat": 47.0139631,
+   "lon": 28.8472399,
+   "tags": {
+    "artwork_type": "bust",
+    "image": "https://photos.app.goo.gl/2aJsXDNGF9tXARvF7",
+    "mapillary": "1294809510916538",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5980064185,
+   "lat": 47.0213169,
+   "lon": 28.8151208,
+   "tags": {
+    "artist_name": "Petru Glavan",
+    "artwork_type": "sculpture",
+    "check_date": "2021-01-23",
+    "material": "bronze",
+    "name": "Băiatul, Fata și Câinele",
+    "name:en": "The Boy, the Girl and the Dog",
+    "name:ro": "Băiatul, Fata și Câinele",
+    "name:ru": "Мальчик, девочка и собака",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6049341531,
+   "lat": 44.4492873,
+   "lon": 26.0880564,
+   "tags": {
+    "artwork_type": "graffiti",
+    "image": "https://photos.app.goo.gl/3o248VAA6LbUsEpP6",
+    "mapillary": "521717858997739",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6049432586,
+   "lat": 44.426265,
+   "lon": 26.0961803,
+   "tags": {
+    "artwork_type": "bust",
+    "image": "https://photos.app.goo.gl/fFGGfPZuLYhUTBiq5",
+    "mapillary": "1327060517689396",
+    "name": "Mihai Eminescu",
+    "subject:wikidata": "Q184935",
+    "subject:wikipedia": "ro:Mihai Eminescu",
+    "tourism": "artwork",
+    "url": "https://www.youtube.com/watch?v=0sUxpE6LTqI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6049432587,
+   "lat": 44.4196456,
+   "lon": 26.094885,
+   "tags": {
+    "artwork_type": "graffiti",
+    "image": "https://photos.app.goo.gl/ac5Rc8bYcbRTaYVs9",
+    "mapillary": "515328956170407",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6049432610,
+   "lat": 44.4004769,
+   "lon": 26.1084897,
+   "tags": {
+    "artwork_type": "sculpture",
+    "image": "https://photos.app.goo.gl/5wq1nChdYkWCF9HM7",
+    "mapillary": "285072103267396",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6049432611,
+   "lat": 44.4005582,
+   "lon": 26.1085006,
+   "tags": {
+    "artwork_type": "sculpture",
+    "image": "https://photos.app.goo.gl/uskJ3wzbgPhhtjWz7",
+    "mapillary": "562958011350195",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6049432612,
+   "lat": 44.4006646,
+   "lon": 26.1083995,
+   "tags": {
+    "artwork_type": "sculpture",
+    "image": "https://photos.app.goo.gl/vrEcdvMNkJpz5SXB6",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6049432613,
+   "lat": 44.4007035,
+   "lon": 26.1082869,
+   "tags": {
+    "artwork_type": "sculpture",
+    "image": "https://photos.app.goo.gl/XRm9WcXkngD2zSHf6",
+    "mapillary": "562958011350195",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6049432614,
+   "lat": 44.4007002,
+   "lon": 26.1081674,
+   "tags": {
+    "artwork_type": "sculpture",
+    "image": "https://photos.app.goo.gl/sRn3HeVfwG7CSYEGA",
+    "mapillary": "212239830707677",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6053554494,
+   "lat": 44.405024,
+   "lon": 26.2103519,
+   "tags": {
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6071370774,
+   "lat": 44.4729672,
+   "lon": 26.078875,
+   "tags": {
+    "artist_name": "Ionel Stoicescu",
+    "artwork_type": "bust",
+    "image": "https://photos.app.goo.gl/YkGEDZV1ZZMDJWaF9",
+    "mapillary": "938045790279048",
+    "name": "Jean Monnet",
+    "subject:wikidata": "Q159700",
+    "subject:wikipedia": "en:Jean Monnet",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6071370775,
+   "lat": 44.4730295,
+   "lon": 26.0788223,
+   "tags": {
+    "artist_name": "Ionel Stoicescu",
+    "artwork_type": "bust",
+    "image": "https://photos.app.goo.gl/VH7YKrgRz1KiyGfS9",
+    "mapillary": "292644795652674",
+    "name": "Sicco Mansholt",
+    "subject:wikidata": "Q364219",
+    "subject:wikipedia": "en:Sicco Mansholt",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6071370776,
+   "lat": 44.4731003,
+   "lon": 26.0788138,
+   "tags": {
+    "artist_name": "Ionel Stoicescu",
+    "artwork_type": "bust",
+    "image": "https://photos.app.goo.gl/yPu8yY4Mv9hwBnye9",
+    "mapillary": "1402282243461745",
+    "name": "Johan Willem Beyen",
+    "subject:wikidata": "Q697276",
+    "subject:wikipedia": "en:Johan Beyen",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6071370777,
+   "lat": 44.473166,
+   "lon": 26.0788617,
+   "tags": {
+    "artist_name": "Ionel Stoicescu",
+    "artwork_type": "bust",
+    "image": "https://photos.app.goo.gl/Q81Zgf6QbYbP63YE7",
+    "mapillary": "921630425283182",
+    "name": "Altiero Spinelli",
+    "subject:wikidata": "Q441294",
+    "subject:wikipedia": "en:Altiero Spinelli",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6071370778,
+   "lat": 44.4732017,
+   "lon": 26.0789496,
+   "tags": {
+    "artist_name": "Ionel Stoicescu",
+    "artwork_type": "bust",
+    "image": "https://photos.app.goo.gl/VupoxuZJP3P8GzxU8",
+    "mapillary": "479761916701070",
+    "name": "Alcide De Gasperi",
+    "subject:wikidata": "Q153832",
+    "subject:wikipedia": "en:Alcide De Gasperi",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6071370779,
+   "lat": 44.4732074,
+   "lon": 26.0790505,
+   "tags": {
+    "artist_name": "Ionel Stoicescu",
+    "artwork_type": "bust",
+    "image": "https://photos.app.goo.gl/BHJcWxAXUoRLCShWA",
+    "mapillary": "954776885291648",
+    "name": "Pierre Werner",
+    "subject:wikidata": "Q315661",
+    "subject:wikipedia": "en:Pierre Werner",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6071370780,
+   "lat": 44.4731755,
+   "lon": 26.0791378,
+   "tags": {
+    "artist_name": "Ionel Stoicescu",
+    "artwork_type": "bust",
+    "image": "https://photos.app.goo.gl/r71ETd6zLtzsukv5A",
+    "mapillary": "128311999322501",
+    "name": "Joseph Bech",
+    "subject:wikidata": "Q315685",
+    "subject:wikipedia": "en:Joseph Bech",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6071370781,
+   "lat": 44.4731038,
+   "lon": 26.0791944,
+   "tags": {
+    "artist_name": "Ionel Stoicescu",
+    "artwork_type": "bust",
+    "image": "https://photos.app.goo.gl/UQ5eVV373Dm6nMPU8",
+    "image_1": "https://d1cuyjsrcm0gby.cloudfront.net/slKrMtm4OVz2upIt8nz09g/thumb-2048.jpg",
+    "mapillary": "144409337652719",
+    "name": "Jean Rey",
+    "subject:wikidata": "Q378289",
+    "subject:wikipedia": "en:Jean Rey (politician)",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6071370782,
+   "lat": 44.4730387,
+   "lon": 26.0791955,
+   "tags": {
+    "artist_name": "Ionel Stoicescu",
+    "artwork_type": "bust",
+    "image": "https://photos.app.goo.gl/k8UM1gPvr4ZoRix48",
+    "mapillary": "1245203779271009",
+    "name": "Paul-Henri Spaak",
+    "subject:wikidata": "Q155691",
+    "subject:wikipedia": "en:Paul-Henri Spaak",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6071370783,
+   "lat": 44.4729744,
+   "lon": 26.0791507,
+   "tags": {
+    "artist_name": "Ionel Stoicescu",
+    "artwork_type": "bust",
+    "image": "https://photos.app.goo.gl/GiyVaBeqe2CzJGn56",
+    "mapillary": "1105055206572437",
+    "name": "Konrad Adenauer",
+    "subject:wikidata": "Q2492",
+    "subject:wikipedia": "en:Konrad Adenauer",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6071370784,
+   "lat": 44.4729368,
+   "lon": 26.0790637,
+   "tags": {
+    "artist_name": "Ionel Stoicescu",
+    "artwork_type": "bust",
+    "image": "https://photos.app.goo.gl/TagrgXynxdsDLUDM9",
+    "mapillary": "488012249059146",
+    "name": "Walter Hallstein",
+    "subject:wikidata": "Q159995",
+    "subject:wikipedia": "en:Walter Hallstein",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6071372085,
+   "lat": 44.4729339,
+   "lon": 26.0789644,
+   "tags": {
+    "artist_name": "Ionel Stoicescu",
+    "artwork_type": "bust",
+    "image": "https://photos.app.goo.gl/x8vGxnMhLBB8giDk7",
+    "mapillary": "900376647361449",
+    "name": "Robert Schuman",
+    "subject:wikidata": "Q15981",
+    "subject:wikipedia": "en:Robert Schuman",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6071372090,
+   "lat": 44.4366792,
+   "lon": 26.0907759,
+   "tags": {
+    "artist_name": "Gheorghe Horvath",
+    "artwork_type": "bust",
+    "heritage": "2",
+    "heritage:operator": "lmi",
+    "image": "https://photos.app.goo.gl/S3n4vh9r9j9D2HmS9",
+    "mapillary": "486474092767682",
+    "material": "bronze",
+    "name": "Gheorghe Panu",
+    "ref:RO:lmi": "B-III-m-B-20045",
+    "start_date": "1912",
+    "tourism": "artwork",
+    "wikidata": "Q18538439",
+    "wikimedia_commons": "Category:Statue of George Panu, Bucharest",
+    "wikipedia": "ro:Bustul lui Gheorghe Panu din București"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6164270296,
+   "lat": 44.4299309,
+   "lon": 26.1012055,
+   "tags": {
+    "artist_name": "Dumitru Pasima",
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Vlad Țepeș",
+    "start_date": "1976",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6356108179,
+   "lat": 44.4186234,
+   "lon": 26.1205701,
+   "tags": {
+    "artwork_type": "sculpture",
+    "description": "Made during the communist time, it symbolizes the endurance of people during that period.",
+    "material": "metal",
+    "name": "Majestic Bars",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6621244150,
+   "lat": 44.4389465,
+   "lon": 26.0495592,
+   "tags": {
+    "artwork_type": "installation",
+    "name": "water turbine blades",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6870912985,
+   "lat": 44.442658,
+   "lon": 26.1013448,
+   "tags": {
+    "artwork_type": "graffiti",
+    "name:en": "Taurus & Eagle WWF",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6944955486,
+   "lat": 44.4309359,
+   "lon": 26.0990277,
+   "tags": {
+    "artist_name": "Dragos Catalin Munteanu",
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Gheorghe Dinica",
+    "tourism": "artwork",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6945484187,
+   "lat": 44.4411733,
+   "lon": 26.1020168,
+   "tags": {
+    "artist_name": "Naum Corcescu",
+    "artwork_type": "bust",
+    "material": "bronze",
+    "memorial": "yes",
+    "name": "Constantin Dobrogeanu-Gherea",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7156822988,
+   "lat": 47.0203205,
+   "lon": 28.8287382,
+   "tags": {
+    "artwork_type": "mural",
+    "name": "Lasă Jelea #PlayNatal",
+    "name:ro": "Lasă Jelea #PlayNatal",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7160734685,
+   "lat": 47.0291796,
+   "lon": 28.8396927,
+   "tags": {
+    "artist_name": "Izzy Izvne",
+    "artwork_type": "graffiti",
+    "name": "Street art",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7169434085,
+   "lat": 44.435652,
+   "lon": 26.0935913,
+   "tags": {
+    "artwork_type": "graffiti",
+    "name:en": "Street Art by Corleone",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7177383986,
+   "lat": 44.4430664,
+   "lon": 26.0996658,
+   "tags": {
+    "name:en": "IP 2018",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7177389085,
+   "lat": 44.4426514,
+   "lon": 26.101064,
+   "tags": {
+    "artwork_type": "graffiti",
+    "name": "Culori pe Cale de Disparitie",
+    "name:en": "Endangered Colors",
+    "name:ro": "Culori pe Cale de Disparitie",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7177389285,
+   "lat": 44.4425982,
+   "lon": 26.1001424,
+   "tags": {
+    "artwork_type": "graffiti",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7178653285,
+   "lat": 44.4457022,
+   "lon": 26.08255,
+   "tags": {
+    "name:en": "Ortaku Angel",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7178654485,
+   "lat": 44.445706,
+   "lon": 26.0828698,
+   "tags": {
+    "name:en": "Allan Dalla Kiero Graffiti",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7178659386,
+   "lat": 44.4448339,
+   "lon": 26.1023715,
+   "tags": {
+    "name:en": "Sweet Damage Crew",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7178660385,
+   "lat": 44.4395932,
+   "lon": 26.082276,
+   "tags": {
+    "image": "https://photos.app.goo.gl/SM7SnxxPeVJYUzcQA",
+    "name:en": "Obie Platon + Irlo",
+    "tourism": "artwork",
+    "url": "https://streetartcities.com/markers/24161"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7178660388,
+   "lat": 44.4335927,
+   "lon": 26.0905013,
+   "tags": {
+    "name:en": "Half Circles",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7178660389,
+   "lat": 44.439965,
+   "lon": 26.0929847,
+   "tags": {
+    "artist_name": "Obie Platon",
+    "artwork_type": "graffiti",
+    "image": "https://photos.app.goo.gl/7o8yHscpQoiZ5pKv7",
+    "name": "Obie Platon",
+    "name:en": "Obie Platon",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7178661587,
+   "lat": 44.4361031,
+   "lon": 26.1000589,
+   "tags": {
+    "name:en": "Obie Platon Ion Mincu",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7178661588,
+   "lat": 44.436358,
+   "lon": 26.0999526,
+   "tags": {
+    "name:en": "Saddo",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7178665885,
+   "lat": 44.4186793,
+   "lon": 26.0934596,
+   "tags": {
+    "name:en": "Waterfall on stairs",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7178666086,
+   "lat": 44.4445777,
+   "lon": 26.1010626,
+   "tags": {
+    "name:en": "Aitch Tiger",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7178666088,
+   "lat": 44.4445757,
+   "lon": 26.1011943,
+   "tags": {
+    "name:en": "Cross Legged Man",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7178668085,
+   "lat": 44.4453457,
+   "lon": 26.0993115,
+   "tags": {
+    "name:en": "Sweet Damage Crew Boy on TV",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7179072185,
+   "lat": 44.4475089,
+   "lon": 26.1017114,
+   "tags": {
+    "name:en": "Don’t panik!",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7179312085,
+   "lat": 44.4445825,
+   "lon": 26.1013882,
+   "tags": {
+    "name:en": "By Cutarica",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7475441107,
+   "lat": 44.4197033,
+   "lon": 26.0839396,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "metal",
+    "name": "Dac",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7483056723,
+   "lat": 44.4383049,
+   "lon": 26.0968721,
+   "tags": {
+    "artist_name": "Mihai Buculei",
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Corneliu Coposu",
+    "start_date": "1996",
+    "subject:wikidata": "Q869137",
+    "tourism": "artwork",
+    "wheelchair": "yes",
+    "wikidata": "Q18542046",
+    "wikipedia": "ro:Monumentul lui Corneliu Coposu din București"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7485099297,
+   "lat": 44.4299935,
+   "lon": 26.0547752,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Mihai Viteazul",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7592156906,
+   "lat": 44.470028,
+   "lon": 26.0818062,
+   "tags": {
+    "artist_name": "Odise Paskali",
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Naim Frashëri",
+    "subject:wikidata": "Q47007",
+    "subject:wikipedia": "en:Naim Frashëri",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7592156907,
+   "lat": 44.4701414,
+   "lon": 26.0820459,
+   "tags": {
+    "artist_name": "Alexandru Mircea Hanc",
+    "artwork_type": "bust",
+    "material": "stone",
+    "name": "Lev Tolstoi",
+    "subject:wikidata": "Q7243",
+    "subject:wikipedia": "en:Leo Tolstoy",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7592156908,
+   "lat": 44.4685656,
+   "lon": 26.0813484,
+   "tags": {
+    "artist_name": "Alexandru Mircea Hanc",
+    "artwork_type": "bust",
+    "material": "marble",
+    "name": "Anton Chekhov",
+    "subject:wikidata": "Q5685",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7592156909,
+   "lat": 44.4684695,
+   "lon": 26.0816608,
+   "tags": {
+    "artist_name": "Constantin Baraschi",
+    "artwork_type": "bust",
+    "material": "marble",
+    "name": "George Coșbuc",
+    "subject:wikidata": "Q473257",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7592156910,
+   "lat": 44.4683152,
+   "lon": 26.0821761,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "stone",
+    "name": "Honoré de Balzac",
+    "subject:wikidata": "Q9711",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7592156911,
+   "lat": 44.4680778,
+   "lon": 26.083728,
+   "tags": {
+    "artist_name": "Iosif Mathé",
+    "artwork_type": "bust",
+    "material": "stone",
+    "name": "Ady Endre",
+    "subject:wikidata": "Q211392",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7592156912,
+   "lat": 44.4682299,
+   "lon": 26.0832643,
+   "tags": {
+    "artist_name": "Gyarmathy Janos",
+    "artwork_type": "bust",
+    "material": "stone",
+    "name": "Béla Bartók",
+    "subject:wikidata": "Q83326",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7592156913,
+   "lat": 44.4679668,
+   "lon": 26.0841776,
+   "tags": {
+    "artist_name": "Constantin Baraschi",
+    "artwork_type": "bust",
+    "material": "stone",
+    "name": "Nicolae Bălcescu",
+    "subject:wikidata": "Q513394",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7592156915,
+   "lat": 44.4703605,
+   "lon": 26.0855468,
+   "tags": {
+    "artist_name": "I. Vlad, C. Grosu",
+    "artwork_type": "bust",
+    "image": "https://photos.app.goo.gl/DzAeyXbG5x1TM5um8",
+    "material": "stone",
+    "name": "Hristo Botev",
+    "subject:wikidata": "Q347118",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7592156916,
+   "lat": 44.4705073,
+   "lon": 26.0855561,
+   "tags": {
+    "artist_name": "Jeko Spiridonov",
+    "artwork_type": "bust",
+    "image": "https://photos.app.goo.gl/Hy4ZouRsGoLau1Zb8",
+    "material": "bronze",
+    "name": "Vasil Levski",
+    "subject:wikidata": "Q318461",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7608850691,
+   "lat": 44.4353007,
+   "lon": 26.1033445,
+   "tags": {
+    "artist_name": "Domenica Regazzoni",
+    "artwork_type": "sculpture",
+    "inscription": "VIOLINO SPACCATO",
+    "material": "bronze",
+    "name": "Fântâna Vioara Spartă",
+    "name:en": "Broken Violin Fountain",
+    "name:fr": "Violon en coupe",
+    "name:it": "Violino Spaccato",
+    "name:ro": "Fântâna Vioara Spartă",
+    "tourism": "artwork",
+    "wikipedia": "ro:Fântâna Vioara Spartă"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7774419863,
+   "lat": 44.4512826,
+   "lon": 26.234185,
+   "tags": {
+    "artwork_type": "sculpture",
+    "name": "Showroom Leona Marmura Granit",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7774465897,
+   "lat": 44.4511141,
+   "lon": 26.2349046,
+   "tags": {
+    "artwork_type": "graffiti",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7843252185,
+   "lat": 44.4441364,
+   "lon": 26.0896542,
+   "tags": {
+    "name:en": "Tiger & Graffiti",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7849534785,
+   "lat": 44.4229749,
+   "lon": 26.1036445,
+   "tags": {
+    "name:en": "Walls for Freedom",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7925450285,
+   "lat": 46.9752082,
+   "lon": 28.8857466,
+   "tags": {
+    "name:en": "Colorful sculptures - Zard Art Lab (07.2020)",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8151274442,
+   "lat": 44.4344041,
+   "lon": 26.0575744,
+   "tags": {
+    "artist_name": "Oscar Späthe",
+    "artwork_type": "bust",
+    "height": "4",
+    "heritage": "2",
+    "heritage:operator": "lmi",
+    "material": "bronze",
+    "name": "Panait Donici",
+    "ref:RO:lmi": "B-III-m-B-20011",
+    "start_date": "1914",
+    "subject:wikidata": "Q12737459",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8286715742,
+   "lat": 47.021327,
+   "lon": 28.8035249,
+   "tags": {
+    "artwork_type": "bust",
+    "inscription": "Patronul spiritual al Brigăzii 2 infanterie motorizată",
+    "name": "Bustul lui Ștefan cel Mare și Sfânt",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8398732807,
+   "lat": 47.0273887,
+   "lon": 28.829098,
+   "tags": {
+    "artwork_type": "installation",
+    "name": "Banca „Pomul Vieții”",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8398732808,
+   "lat": 47.0272718,
+   "lon": 28.8289864,
+   "tags": {
+    "artwork_type": "installation",
+    "name": "I love Chișinău",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8415333993,
+   "lat": 44.4341621,
+   "lon": 26.0461033,
+   "tags": {
+    "artist_name": "Valentin Tănase",
+    "artwork_type": "sculpture",
+    "material": "marble",
+    "memorial": "sculpture",
+    "name": "Monumentul Artiștilor Muzicii Românești",
+    "start_date": "2019",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8417619639,
+   "lat": 46.9352697,
+   "lon": 28.9353819,
+   "tags": {
+    "addr:housenumber": "80",
+    "addr:street": "bulevardul Dacia",
+    "amenity": "car_rental",
+    "artist_name": "Veaceslav Jiglițchi",
+    "artwork_type": "sculpture",
+    "check_date": "2021-02-07",
+    "name": "Sculptura „Echipajul”",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8565813427,
+   "lat": 44.4245069,
+   "lon": 26.1377698,
+   "tags": {
+    "artist_name": "Dragoș Cătălin Munteanu",
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Nicolae Cajal",
+    "start_date": "2015",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8607293217,
+   "lat": 47.0206906,
+   "lon": 28.8155918,
+   "tags": {
+    "name": "Trandafir roșu",
+    "name:en": "Red rose",
+    "name:ru": "Красная роза",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8713996370,
+   "lat": 47.0298275,
+   "lon": 28.7877596,
+   "tags": {
+    "artwork_type": "bust",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8713996371,
+   "lat": 47.029825,
+   "lon": 28.7878031,
+   "tags": {
+    "artwork_type": "bust",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8713996372,
+   "lat": 47.0298246,
+   "lon": 28.7878446,
+   "tags": {
+    "artwork_type": "bust",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8713996373,
+   "lat": 47.0298254,
+   "lon": 28.7878854,
+   "tags": {
+    "artwork_type": "bust",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8713996374,
+   "lat": 47.0300285,
+   "lon": 28.7874038,
+   "tags": {
+    "artwork_type": "bust",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8713996375,
+   "lat": 47.0300315,
+   "lon": 28.7874644,
+   "tags": {
+    "artwork_type": "bust",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8713996376,
+   "lat": 47.030032,
+   "lon": 28.7875282,
+   "tags": {
+    "artwork_type": "bust",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8713996377,
+   "lat": 47.0300346,
+   "lon": 28.7875888,
+   "tags": {
+    "artwork_type": "bust",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8713996378,
+   "lat": 47.0300363,
+   "lon": 28.7876507,
+   "tags": {
+    "artwork_type": "bust",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8713996379,
+   "lat": 47.0300381,
+   "lon": 28.7877017,
+   "tags": {
+    "artwork_type": "bust",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8713996380,
+   "lat": 47.0300389,
+   "lon": 28.7877661,
+   "tags": {
+    "artwork_type": "bust",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8713996381,
+   "lat": 47.0300407,
+   "lon": 28.7878319,
+   "tags": {
+    "artwork_type": "bust",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8713996382,
+   "lat": 47.0300433,
+   "lon": 28.7878899,
+   "tags": {
+    "artwork_type": "bust",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8738484162,
+   "lat": 44.4392366,
+   "lon": 26.0653599,
+   "tags": {
+    "artwork_type": "sculpture",
+    "material": "metal",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8780483106,
+   "lat": 44.4340507,
+   "lon": 26.0429155,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Tudor Vladimirescu",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8780486136,
+   "lat": 44.4347827,
+   "lon": 26.0416204,
+   "tags": {
+    "artwork_type": "sculpture",
+    "name": "Metal bird",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8880946095,
+   "lat": 44.4414054,
+   "lon": 26.1798493,
+   "tags": {
+    "addr:city": "București",
+    "addr:street": "Șoseaua Pantelimon",
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Lucian Blaga",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9016681217,
+   "lat": 44.3838036,
+   "lon": 26.115419,
+   "tags": {
+    "addr:city": "București",
+    "addr:street": "Bulevardul Alexandru Obregia",
+    "craft": "winery",
+    "name": "Crama Mozaic"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9111113466,
+   "lat": 44.4223925,
+   "lon": 26.1525346,
+   "tags": {
+    "artwork_type": "installation",
+    "material": "metal",
+    "name": "Calul Titanilor",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9181844485,
+   "lat": 46.9486469,
+   "lon": 28.7738657,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Alexandru cel Bun",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9181844487,
+   "lat": 46.9485378,
+   "lon": 28.7739441,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Regele Ferdinand I Întregitorul",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9192608744,
+   "lat": 44.4346704,
+   "lon": 26.0999357,
+   "tags": {
+    "addr:city": "București",
+    "addr:housenumber": "9",
+    "addr:postcode": "030016",
+    "addr:postcode:source": "Date de la Poșta Română, publicate sub Licența pentru Guvernare Deschisă v1.0 la http://date.gov.ro/organization/posta-romana",
+    "addr:street": "Bulevardul Regina Elisabeta",
+    "amenity": "cafe",
+    "name": "Mosaic Coffee"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9245371282,
+   "lat": 46.9466575,
+   "lon": 28.7744705,
+   "tags": {
+    "artwork_type": "bust",
+    "description": "27.07.1963 - 13.07.1983\nOstaș - internaționalist, căzut cu moarte de erou în Afganistan.\n„Nimeni nu-i uitat, nimic nu se uită”",
+    "name": "Sanduță Petru",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9256307469,
+   "lat": 46.9421192,
+   "lon": 28.7780488,
+   "tags": {
+    "artist_name": "Petru Costin",
+    "artwork_type": "installation",
+    "name": "Elicopter MI-2",
+    "tourism": "artwork",
+    "website": "https://customs.gov.md/api/media/03/06/2020/191108_sc_SV-9569.jpg"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9273190872,
+   "lat": 44.4326386,
+   "lon": 26.0972649,
+   "tags": {
+    "addr:city": "București",
+    "addr:housenumber": "15",
+    "addr:postcode": "030023",
+    "addr:postcode:source": "Date de la Poșta Română, publicate sub Licența pentru Guvernare Deschisă v1.0 la http://date.gov.ro/organization/posta-romana",
+    "addr:street": "Calea Victoriei",
+    "artwork_type": "sculpture",
+    "source:addr:street": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9394387064,
+   "lat": 44.4201044,
+   "lon": 26.1506794,
+   "tags": {
+    "artwork_type": "sculpture",
+    "material": "metal",
+    "name": "Sculptura Titan",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9452245953,
+   "lat": 47.0162163,
+   "lon": 28.8050536,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Georgi Dimitrov",
+    "name:ro": "Georgi Dimitrov",
+    "name:ru": "Георгий Димитров",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9452245954,
+   "lat": 47.0161837,
+   "lon": 28.8048306,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Karl Marx",
+    "name:ro": "Karl Marx",
+    "name:ru": "Карл Маркс",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9452530056,
+   "lat": 47.0221825,
+   "lon": 28.8158733,
+   "tags": {
+    "artwork_type": "sculpture",
+    "name": "Sculptura-simbol în Memoria Victimelor Violenței în Familie",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9454801625,
+   "lat": 47.0399665,
+   "lon": 28.8083726,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Ghenadie Iablocikin",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9788634778,
+   "lat": 47.0347718,
+   "lon": 28.8194883,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Ion Lupan",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9788634779,
+   "lat": 47.0348332,
+   "lon": 28.8195693,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Ilarion Postolachi",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9835528667,
+   "lat": 47.0205505,
+   "lon": 28.8206629,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Alexandru Oatul",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9986698917,
+   "lat": 44.3637851,
+   "lon": 26.190993,
+   "tags": {
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10108672219,
+   "lat": 44.4681658,
+   "lon": 26.0825488,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "brass",
+    "name": "Șota Rustaveli",
+    "subject:wikidata": "Q132984",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10250221939,
+   "lat": 44.4352873,
+   "lon": 26.0794124,
+   "tags": {
+    "artist_name": "Ion Lucian Murnu",
+    "artwork_type": "bust",
+    "inscription": "George Stephănescu\nCompozitor\n1843-1925\nFondatorul Operei Române",
+    "material": "bronze",
+    "name": "George Stephănescu",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10278193879,
+   "lat": 47.0190869,
+   "lon": 28.8456417,
+   "tags": {
+    "artwork_type": "mural",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10291370410,
+   "lat": 47.028499,
+   "lon": 28.8324047,
+   "tags": {
+    "name:en": "Football monument",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10707720574,
+   "lat": 44.4379667,
+   "lon": 26.0652588,
+   "tags": {
+    "artist_name": "Ion Dimitriu-Bârlad",
+    "artwork_type": "bust",
+    "heritage": "2",
+    "heritage:operator": "lmi",
+    "historic": "memorial",
+    "memorial": "bust",
+    "name": "Bustul doctorului Dimitrie Grecescu",
+    "ref:RO:lmi": "B-III-m-B-19973",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10709213450,
+   "lat": 44.4333315,
+   "lon": 26.0826451,
+   "tags": {
+    "artist_name": "Cornel Medrea",
+    "artwork_type": "bust",
+    "heritage": "2",
+    "heritage:operator": "lmi",
+    "memorial": "bust",
+    "name": "Victor Babeș",
+    "ref:RO:lmi": "B-III-m-B-19990",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10756004831,
+   "lat": 44.4679297,
+   "lon": 26.0744633,
+   "tags": {
+    "artist_name": "Valentin Tănase",
+    "artwork_type": "bust",
+    "inscription": "Mareșal Alexandru Averescu",
+    "material": "bronze",
+    "name": "Alexandru Averescu",
+    "start_date": "2018",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10767500451,
+   "lat": 46.9492196,
+   "lon": 28.7725995,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Bustul lui Alexandru Marghiloman",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10767500452,
+   "lat": 46.9492102,
+   "lon": 28.7726332,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Bustul lui Ion Inculeț",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10829454607,
+   "lat": 44.4238909,
+   "lon": 26.1073048,
+   "tags": {
+    "artwork_type": "bust",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10840534159,
+   "lat": 44.3693542,
+   "lon": 26.0892179,
+   "tags": {
+    "artwork_type": "installation",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10867376124,
+   "lat": 44.4427365,
+   "lon": 26.1576277,
+   "tags": {
+    "artwork_type": "sculpture",
+    "material": "marble",
+    "name": "Mâna Întinsă",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10877381995,
+   "lat": 44.4369497,
+   "lon": 26.089189,
+   "tags": {
+    "artist_name": "Constantin Baraschi",
+    "artwork_type": "bust",
+    "heritage": "2",
+    "heritage:operator": "lmi",
+    "image": "https://photos.app.goo.gl/pGCV7pwLtK7gS74MA",
+    "inscription": "N. BALCESCU\n1819-1852",
+    "material": "marble",
+    "name": "Nicolae Bălcescu",
+    "ref:RO:lmi": "B-III-m-B-20033",
+    "start_date": "1943-06-27",
+    "subject:wikidata": "Q513394",
+    "subject:wikipedia": "en:Nicolae Bălcescu",
+    "tourism": "artwork",
+    "wikimedia_commons": "Category:Bust_of_Nicolae_Bălcescu_(Bucharest)"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10877381996,
+   "lat": 44.4365537,
+   "lon": 26.0891178,
+   "tags": {
+    "artist_name": "Ion Grigore Popovici",
+    "artwork_type": "bust",
+    "heritage": "2",
+    "heritage:operator": "lmi",
+    "inscription": "GH. COȘBUC\n1866-1918",
+    "material": "marble",
+    "name": "George Coșbuc",
+    "ref:RO:lmi": "B-III-m-B-20036",
+    "start_date": "1943-06-27",
+    "subject:wikidata": "Q473257",
+    "subject:wikipedia": "en:George Coșbuc",
+    "tourism": "artwork",
+    "wikimedia_commons": "Category:Bust of George Coșbuc (Bucharest)"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10877381997,
+   "lat": 44.4367988,
+   "lon": 26.0888854,
+   "tags": {
+    "artist_name": "Milița Petrașcu",
+    "artwork_type": "bust",
+    "heritage": "2",
+    "heritage:operator": "lmi",
+    "inscription": "AL. ODOBESCU\n1834-1895",
+    "material": "marble",
+    "name": "Alexandru Odobescu",
+    "ref:RO:lmi": "B-III-m-B-20041",
+    "start_date": "1943-06-27",
+    "subject:wikidata": "Q365062",
+    "tourism": "artwork",
+    "wikimedia_commons": "Category:Bust of Alexandru Odobescu (Bucharest)"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10877381998,
+   "lat": 44.4367038,
+   "lon": 26.0894295,
+   "tags": {
+    "artist_name": "Oscar Han",
+    "artwork_type": "bust",
+    "heritage": "2",
+    "heritage:operator": "lmi",
+    "inscription": "AL. VLAHUȚĂ\n1858-1919",
+    "material": "marble",
+    "name": "Alexandru Vlahuță",
+    "ref:RO:lmi": "B-III-m-B-20042",
+    "start_date": "1943-06-27",
+    "subject:wikidata": "Q648598",
+    "subject:wikipedia": "en:Alexandru Vlahuță",
+    "tourism": "artwork",
+    "wikimedia_commons": "Category:Bust of Alexandru Vlahuță (Bucharest)"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10877381999,
+   "lat": 44.4369364,
+   "lon": 26.0890571,
+   "tags": {
+    "artist_name": "Teodor Burcă",
+    "artwork_type": "bust",
+    "heritage": "2",
+    "heritage:operator": "lmi",
+    "inscription": "VASILE ALECSANDRI\n1819-1890",
+    "material": "marble",
+    "name": "Vasile Alecsandri",
+    "ref:RO:lmi": "B-III-m-B-20032",
+    "start_date": "1943-06-27",
+    "subject:wikidata": "Q352004",
+    "subject:wikipedia": "en:Vasile Alecsandri",
+    "tourism": "artwork",
+    "wikimedia_commons": "Category:Bust of Vasile Alecsandri (Bucharest)"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10877382000,
+   "lat": 44.4369122,
+   "lon": 26.0893209,
+   "tags": {
+    "artist_name": "Mihai Onofrei",
+    "artwork_type": "bust",
+    "heritage": "2",
+    "heritage:operator": "lmi",
+    "inscription": "B.P. HASDEU\n1838-1907",
+    "material": "marble",
+    "name": "Bogdan Petriceicu Hasdeu",
+    "ref:RO:lmi": "B-III-m-B-20038",
+    "start_date": "1943-06-27",
+    "subject:wikidata": "Q2389145",
+    "subject:wikipedia": "en:Bogdan Petriceicu Hasdeu",
+    "tourism": "artwork",
+    "wikimedia_commons": "Category:Bust of Bogdan Petriceicu Hasdeu (Bucharest)"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10877382001,
+   "lat": 44.4368755,
+   "lon": 26.0889438,
+   "tags": {
+    "artist_name": "Ion Jalea",
+    "artwork_type": "bust",
+    "heritage": "2",
+    "heritage:operator": "lmi",
+    "inscription": "MIHAIL EMINESCU\n1850-1889",
+    "material": "marble",
+    "name": "Mihai Eminescu",
+    "ref:RO:lmi": "B-III-m-B-20037",
+    "start_date": "1943-06-27",
+    "subject:wikidata": "Q184935",
+    "subject:wikipedia": "en:Mihai Eminescu",
+    "tourism": "artwork",
+    "wikimedia_commons": "Category:Bust of Mihai Eminescu by Ion Jalea (Bucharest)"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10877382002,
+   "lat": 44.4367004,
+   "lon": 26.088896,
+   "tags": {
+    "artist_name": "Ion Dimitriu-Bârlad",
+    "artwork_type": "bust",
+    "heritage": "2",
+    "heritage:operator": "lmi",
+    "inscription": "TITU MAIORESCU\n1840-1917",
+    "material": "marble",
+    "name": "Titu Maiorescu",
+    "ref:RO:lmi": "B-III-m-B-20040",
+    "start_date": "1943-06-27",
+    "subject:wikidata": "Q342564",
+    "subject:wikipedia": "en:Titu Maiorescu",
+    "tourism": "artwork",
+    "wikimedia_commons": "Category:Bust of Titu Maiorescu (Bucharest)"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10877382003,
+   "lat": 44.4365929,
+   "lon": 26.088987,
+   "tags": {
+    "artist_name": "Oscar Späthe",
+    "artwork_type": "bust",
+    "heritage": "2",
+    "heritage:operator": "lmi",
+    "inscription": "I.L. CARAGIALE\n1852-1912",
+    "material": "marble",
+    "name": "Ion Luca Caragiale",
+    "ref:RO:lmi": "B-III-m-B-20034",
+    "start_date": "1943-06-27",
+    "subject:wikidata": "Q315132",
+    "subject:wikipedia": "en:Ion Luca Caragiale",
+    "tourism": "artwork",
+    "wikimedia_commons": "Category:Bust of Ion Luca Caragiale by Oscar Späthe (Bucharest)"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10877382004,
+   "lat": 44.4365629,
+   "lon": 26.0892532,
+   "tags": {
+    "artist_name": "Cornel Medrea",
+    "artwork_type": "bust",
+    "heritage": "2",
+    "heritage:operator": "lmi",
+    "inscription": "ST. O. IOSIF\n1875-1913",
+    "material": "marble",
+    "name": "Ștefan Octavian Iosif",
+    "ref:RO:lmi": "B-III-m-B-20039",
+    "start_date": "1943-06-27",
+    "subject:wikidata": "Q2062401",
+    "subject:wikipedia": "en:Ștefan Octavian Iosif",
+    "tourism": "artwork",
+    "wikimedia_commons": "Category:Bust of Ștefan Octavian Iosif (Bucharest)"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10877399405,
+   "lat": 44.4366329,
+   "lon": 26.0893863,
+   "tags": {
+    "artist_name": "Ion Jiga",
+    "artwork_type": "bust",
+    "heritage": "2",
+    "heritage:operator": "lmi",
+    "inscription": "ION CREANGĂ\n1837-1889",
+    "material": "marble",
+    "name": "Ion Creangă",
+    "ref:RO:lmi": "B-III-m-B-20035",
+    "start_date": "1943-06-27",
+    "subject:wikidata": "Q204810",
+    "subject:wikipedia": "en:Ion Creangă",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10877399406,
+   "lat": 44.436818,
+   "lon": 26.0894178,
+   "tags": {
+    "artist_name": "Alexandru Călinescu",
+    "artwork_type": "bust",
+    "heritage": "2",
+    "heritage:operator": "lmi",
+    "image": "https://photos.app.goo.gl/vHxpnEWm3LxGHBH77",
+    "inscription": "DUILIU ZAMFIRESCU\n1858-1922",
+    "material": "marble",
+    "name": "Duiliu Zamfirescu",
+    "ref:RO:lmi": "B-III-m-B-20043",
+    "start_date": "1943-06-27",
+    "subject:wikidata": "Q1264222",
+    "subject:wikipedia": "en:Duiliu Zamfirescu",
+    "tourism": "artwork",
+    "wikimedia_commons": "Category:Bust of Duiliu Zamfirescu (Bucharest)"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10878225758,
+   "lat": 44.4933216,
+   "lon": 26.0859311,
+   "tags": {
+    "artwork_type": "installation",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10880779972,
+   "lat": 44.4448759,
+   "lon": 26.0815384,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Haralambie Botescu",
+    "tourism": "artwork",
+    "wikidata": "Q18538419",
+    "wikipedia": "ro:Bustul doctorului Haralambie Botescu"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10932646386,
+   "lat": 46.9797631,
+   "lon": 28.8673138,
+   "tags": {
+    "artist_name": "Dmitri Potapov",
+    "artwork_type": "mural",
+    "check_date": "2023-05-28",
+    "name": "Speranța",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10942259265,
+   "lat": 44.4836577,
+   "lon": 26.0746562,
+   "tags": {
+    "artwork_type": "sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10942259266,
+   "lat": 44.4835235,
+   "lon": 26.0746886,
+   "tags": {
+    "artwork_type": "sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10942259267,
+   "lat": 44.4835422,
+   "lon": 26.0748764,
+   "tags": {
+    "artwork_type": "sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10942259268,
+   "lat": 44.4835653,
+   "lon": 26.0750646,
+   "tags": {
+    "artwork_type": "sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10942259269,
+   "lat": 44.4834202,
+   "lon": 26.0750996,
+   "tags": {
+    "artwork_type": "sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10942259270,
+   "lat": 44.4833976,
+   "lon": 26.0749161,
+   "tags": {
+    "artwork_type": "sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10942259271,
+   "lat": 44.4833741,
+   "lon": 26.0747247,
+   "tags": {
+    "artwork_type": "sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10942259272,
+   "lat": 44.4836799,
+   "lon": 26.0748367,
+   "tags": {
+    "artwork_type": "sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10942259273,
+   "lat": 44.4837038,
+   "lon": 26.0750312,
+   "tags": {
+    "artwork_type": "sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10942259274,
+   "lat": 44.4837713,
+   "lon": 26.0747065,
+   "tags": {
+    "artwork_type": "sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10942259276,
+   "lat": 44.4840827,
+   "lon": 26.0749753,
+   "tags": {
+    "artwork_type": "sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10942259277,
+   "lat": 44.4840813,
+   "lon": 26.0749342,
+   "tags": {
+    "artwork_type": "sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10942259278,
+   "lat": 44.4835903,
+   "lon": 26.0754357,
+   "tags": {
+    "artwork_type": "sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10942259328,
+   "lat": 44.4843082,
+   "lon": 26.0749564,
+   "tags": {
+    "artwork_type": "sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10942259329,
+   "lat": 44.4843032,
+   "lon": 26.0749073,
+   "tags": {
+    "artwork_type": "sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11015270088,
+   "lat": 44.494071,
+   "lon": 26.0722267,
+   "tags": {
+    "addr:city": "București",
+    "addr:housenumber": "8",
+    "addr:postcode": "013721",
+    "addr:street": "Strada Gârlei",
+    "artwork_type": "sculpture",
+    "material": "concrete",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11015270102,
+   "lat": 44.4941363,
+   "lon": 26.0722028,
+   "tags": {
+    "artwork_type": "sculpture",
+    "material": "concrete",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11037311238,
+   "lat": 44.4759617,
+   "lon": 26.07069,
+   "tags": {
+    "artwork_type": "sculpture",
+    "height": "3",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11150618995,
+   "lat": 44.557604,
+   "lon": 25.9519331,
+   "tags": {
+    "artwork_type": "bust",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11155579190,
+   "lat": 44.434493,
+   "lon": 26.0712747,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Avicena",
+    "subject:wikidata": "Q8011",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11182793898,
+   "lat": 44.4380508,
+   "lon": 26.0954199,
+   "tags": {
+    "addr:city": "București",
+    "artist_name": "Adrian Pîrvu",
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Avram Iancu",
+    "start_date": "2018",
+    "subject:wikidata": "Q720450",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11182793914,
+   "lat": 44.4381018,
+   "lon": 26.0956157,
+   "tags": {
+    "addr:city": "București",
+    "artist_name": "Vit Bojnansky",
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Alexander Dubček",
+    "start_date": "2016",
+    "subject:wikidata": "Q150543",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11205794909,
+   "lat": 44.4385242,
+   "lon": 26.1004578,
+   "tags": {
+    "artwork_type": "graffiti",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11529162679,
+   "lat": 44.4886617,
+   "lon": 26.1714685,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "marble",
+    "name": "Tudor Vladimirescu",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11708447716,
+   "lat": 47.0269243,
+   "lon": 28.8217914,
+   "tags": {
+    "artwork_type": "graffiti",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11739360709,
+   "lat": 47.0287466,
+   "lon": 28.8200417,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Józef Piłsudski",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11766297370,
+   "lat": 47.0289525,
+   "lon": 28.8208044,
+   "tags": {
+    "artwork_type": "mosaic",
+    "name": "Mosaic",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11787957270,
+   "lat": 46.9827791,
+   "lon": 28.865571,
+   "tags": {
+    "artwork_type": "mural",
+    "name": "Стена Цоя",
+    "subject": "Виктор Цой",
+    "subject:wikipedia": "https://ru.wikipedia.org/wiki/%D0%A6%D0%BE%D0%B9,_%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80_%D0%A0%D0%BE%D0%B1%D0%B5%D1%80%D1%82%D0%BE%D0%B2%D0%B8%D1%87",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11867272174,
+   "lat": 46.9930456,
+   "lon": 28.8760739,
+   "tags": {
+    "name:en": "Medeya Decor Office",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11880920380,
+   "lat": 44.4367504,
+   "lon": 26.0485966,
+   "tags": {
+    "artwork_type": "sculpture",
+    "material": "metal",
+    "name": "Copacul cu luminițe",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11884174765,
+   "lat": 44.438494,
+   "lon": 26.0301591,
+   "tags": {
+    "artwork_type": "sculpture",
+    "name": "Îndrăgostiții de la Teatrul Masca",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11884174766,
+   "lat": 44.4385343,
+   "lon": 26.0301046,
+   "tags": {
+    "artwork_type": "installation",
+    "name": "Lacătele Dragostei",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12010629990,
+   "lat": 47.0352437,
+   "lon": 28.8612139,
+   "tags": {
+    "artwork_type": "sculpture",
+    "material": "concrete",
+    "name": "Nai",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12065722369,
+   "lat": 44.435832,
+   "lon": 26.0996253,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Ion Mincu",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12194949204,
+   "lat": 44.5312558,
+   "lon": 26.0923638,
+   "tags": {
+    "name": "Colorful owl",
+    "name:ro": "Bufnița colorată",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12235144389,
+   "lat": 44.4385209,
+   "lon": 26.1173211,
+   "tags": {
+    "artwork_type": "bust",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12319026781,
+   "lat": 44.4893809,
+   "lon": 26.1573858,
+   "tags": {
+    "artwork_type": "sculpture",
+    "material": "concrete",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12344517703,
+   "lat": 44.5008707,
+   "lon": 26.1639508,
+   "tags": {
+    "artwork_type": "sculpture",
+    "material": "concrete",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12406962717,
+   "lat": 44.4213301,
+   "lon": 26.1638895,
+   "tags": {
+    "artwork_type": "bust",
+    "material": "metal",
+    "name": "Nicolae Grigorescu",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12493379680,
+   "lat": 44.4306771,
+   "lon": 26.1122203,
+   "tags": {
+    "artist_name": "Constantin Bălăcescu",
+    "artwork_type": "bust",
+    "heritage": "2",
+    "heritage:operator": "lmi",
+    "material": "marble",
+    "name": "Bustul lui August Treboniu Laurian",
+    "ref:RO:lmi": "B-III-m-B-20002",
+    "tourism": "artwork",
+    "wikidata": "Q18538432",
+    "wikipedia": "ro:Bustul lui August Treboniu Laurian din București"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12791659944,
+   "lat": 46.9999627,
+   "lon": 28.853969,
+   "tags": {
+    "artist_name": "Aleksandr Kuzmin",
+    "artwork_type": "mosaic",
+    "check_date": "2023-08-01",
+    "name": "Mozaicul „Dansul Muzelor”",
+    "name:en": "The Dance of the Muses Mosaic",
+    "name:fr": "Mosaïque « La Danse des Muses »",
+    "name:ro": "Mozaicul „Dansul Muzelor”",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12791659947,
+   "lat": 47.0071816,
+   "lon": 28.851837,
+   "tags": {
+    "artist_name": "Aurel David",
+    "artwork_type": "mosaic",
+    "check_date": "2024-06-01",
+    "name": "Mozaicul „Plugarul Universului”",
+    "name:en": "Plowman of the Universe Mosaic",
+    "name:fr": "Mosaïque « Le Laboureur de l’Univers »",
+    "name:ro": "Mozaicul „Plugarul Universului”",
+    "start_date": "1972",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13005936573,
+   "lat": 44.4151313,
+   "lon": 26.095191,
+   "tags": {
+    "artist_name": "Beau Le Rouge & Maya Tong @ Acelines Production",
+    "artwork_type": "street_art",
+    "image": "https://www.newerahumans.com/images/mapmain/eu-ro-bu-carol.jpg",
+    "name": "New Era Humans Sci-fi (Parcul Carol I, București, Romania)",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13037208773,
+   "lat": 47.0147265,
+   "lon": 28.7514728,
+   "tags": {
+    "artwork_type": "bust",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13075417472,
+   "lat": 47.0429184,
+   "lon": 28.8901242,
+   "tags": {
+    "artwork_type": "sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13075438819,
+   "lat": 47.0428644,
+   "lon": 28.8901108,
+   "tags": {
+    "artwork_type": "sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13105803724,
+   "lat": 47.0494435,
+   "lon": 28.7899812,
+   "tags": {
+    "abandoned:building": "yes",
+    "addr:city": "Chisinau",
+    "country": "Moldova",
+    "entrance": "yes",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13134959229,
+   "lat": 47.0164666,
+   "lon": 28.8387975,
+   "tags": {
+    "artwork_type": "sculpture",
+    "name": "Păstrați curățenia",
+    "name:es": "Mantened la limpieza",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13134959249,
+   "lat": 47.0177361,
+   "lon": 28.8405118,
+   "tags": {
+    "artwork_type": "sculpture",
+    "material": "topiary",
+    "subject": "rabbit",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13346236887,
+   "lat": 47.0237405,
+   "lon": 28.8254761,
+   "tags": {
+    "artwork_type": "bust",
+    "image": "https://photos.app.goo.gl/KSabSKA74wkzCAnWA",
+    "name": "Nicolae Iorga",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13456671055,
+   "lat": 44.4306824,
+   "lon": 26.1040368,
+   "tags": {
+    "artwork_type": "installation",
+    "name": "Gongul Thaliei din Piața Timpului",
+    "tourism": "artwork",
+    "wikidata": "Q18540534",
+    "wikipedia": "ro:Gongul Thaliei din Piața Timpului"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13456671056,
+   "lat": 44.4315184,
+   "lon": 26.1058487,
+   "tags": {
+    "artwork_type": "graffiti",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13469875459,
+   "lat": 44.438616,
+   "lon": 26.0892044,
+   "tags": {
+    "artist_name": "Filip Marin",
+    "artwork_type": "bust",
+    "material": "bronze",
+    "name": "Theodor Șerbănescu",
+    "subject:wikidata": "Q12742230",
+    "subject:wikipedia": "en:Theodor Șerbănescu",
+    "tourism": "artwork",
+    "wikidata": "Q18538448",
+    "wikipedia": "ro:Bustul lui Theodor Șerbănescu din București"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13469875460,
+   "lat": 44.4386713,
+   "lon": 26.0896518,
+   "tags": {
+    "artist_name": "Filip Marin",
+    "artwork_type": "bust",
+    "material": "marble",
+    "name": "Traian Demetrescu",
+    "subject:wikidata": "Q7832690",
+    "subject:wikipedia": "en:Traian Demetrescu",
+    "tourism": "artwork",
+    "wikidata": "Q18538449",
+    "wikipedia": "ro:Bustul lui Traian Demetrescu din București"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13469922705,
+   "lat": 44.4384471,
+   "lon": 26.0887047,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Maica Smara",
+    "subject:wikidata": "Q12741005",
+    "subject:wikipedia": "en:Smaranda Gheorghiu",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13530417107,
+   "lat": 44.4431521,
+   "lon": 26.0904725,
+   "tags": {
+    "artwork_type": "graffiti",
+    "image": "https://photos.app.goo.gl/UMqrf1Yaf9JJeFoD8",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13583332404,
+   "lat": 44.4198205,
+   "lon": 26.0129569,
+   "tags": {
+    "artist_name": "Doru Drăguşin",
+    "artwork_type": "bust",
+    "inscription": "Bust amplasat în zona verde limitrofă a cartierului Brâncuși.",
+    "material": "bronze",
+    "name": "Constantin Brancuși",
+    "start_date": "2007",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13961685684,
+   "lat": 44.4372969,
+   "lon": 26.0656878,
+   "tags": {
+    "artwork_type": "bust",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14249163485,
+   "lat": 47.0223399,
+   "lon": 28.8324622,
+   "tags": {
+    "artwork_type": "mural",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14252965178,
+   "lat": 47.0183721,
+   "lon": 28.8203216,
+   "tags": {
+    "artwork_type": "sculpture",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14252965183,
+   "lat": 47.0168426,
+   "lon": 28.824702,
+   "tags": {
+    "artwork_type": "bust",
+    "name:en": "Bustul lui Mustafa Kemal Ataturk",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14253073499,
+   "lat": 47.011894,
+   "lon": 28.842363,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Bustul lui Lev Tolstoi",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14255387085,
+   "lat": 47.0250059,
+   "lon": 28.8272112,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Dumitru Matcovschi",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14255387086,
+   "lat": 47.0249017,
+   "lon": 28.8273764,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Constantin Stere",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14255387087,
+   "lat": 47.0250665,
+   "lon": 28.8273024,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Lucian Blaga",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14255387088,
+   "lat": 47.0249313,
+   "lon": 28.8274107,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Adrian Paunescu",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14255387089,
+   "lat": 47.0250556,
+   "lon": 28.8276308,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Nichita Stanescu",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14255387090,
+   "lat": 47.0251921,
+   "lon": 28.827279,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Liviu Rebreanu",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14255387091,
+   "lat": 47.0252269,
+   "lon": 28.8267125,
+   "tags": {
+    "artwork_type": "bust",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14255387092,
+   "lat": 47.025142,
+   "lon": 28.8267086,
+   "tags": {
+    "artwork_type": "bust",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14255387093,
+   "lat": 47.0252551,
+   "lon": 28.8275303,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Griorge Vieru",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14255387094,
+   "lat": 47.0253838,
+   "lon": 28.8276421,
+   "tags": {
+    "artwork_type": "bust",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14255387095,
+   "lat": 47.025228,
+   "lon": 28.8279204,
+   "tags": {
+    "artwork_type": "bust",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14255387096,
+   "lat": 47.0252618,
+   "lon": 28.8279428,
+   "tags": {
+    "artwork_type": "bust",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14255387097,
+   "lat": 47.0252839,
+   "lon": 28.8279776,
+   "tags": {
+    "artwork_type": "bust",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14255387098,
+   "lat": 47.0254177,
+   "lon": 28.8275874,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Ion Luca Caragiale",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14255387099,
+   "lat": 47.0254414,
+   "lon": 28.8275253,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "George Bacovia",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14255387100,
+   "lat": 47.0254787,
+   "lon": 28.8274706,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Andrei Muresanu",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14255390801,
+   "lat": 47.0254245,
+   "lon": 28.8273836,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Octavian Goga",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14255390802,
+   "lat": 47.0253855,
+   "lon": 28.8274234,
+   "tags": {
+    "artwork_type": "bust",
+    "name": "Alexie Mateevici",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14255390804,
+   "lat": 47.0262258,
+   "lon": 28.8289021,
+   "tags": {
+    "artwork_type": "sculpture",
+    "name": "Beer",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14260296865,
+   "lat": 47.0268383,
+   "lon": 28.835786,
+   "tags": {
+    "artwork_type": "sculpture",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14521139801,
+   "lat": 44.4224011,
+   "lon": 26.1036306,
+   "tags": {
+    "name": "Vinicius JR graffiti",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14521139901,
+   "lat": 44.4439164,
+   "lon": 26.0896352,
+   "tags": {
+    "addr:housenumber": "9-28",
+    "addr:street": "Strada General Constantin Budișteanu",
+    "name": "St Patrick wall painting",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14521139902,
+   "lat": 44.4427593,
+   "lon": 26.1294949,
+   "tags": {
+    "addr:housenumber": "90-96",
+    "addr:street": "Șoseaua Mihai Bravu",
+    "name": "Totul este in regula / This is fine",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "way",
+   "id": 23704491,
+   "center": {
+    "lat": 44.4380657,
+    "lon": 26.160337
+   },
+   "tags": {
+    "highway": "residential",
+    "is_in:city": "București",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Strada Mozaicului",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 46424957,
+   "center": {
+    "lat": 44.4378832,
+    "lon": 26.1595603
+   },
+   "tags": {
+    "highway": "service",
+    "is_in:city": "București",
+    "lit": "no",
+    "maxspeed": "RO:urban",
+    "name": "Strada Mozaicului",
+    "service": "parking_aisle",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 204664015,
+   "center": {
+    "lat": 44.4376191,
+    "lon": 26.1600203
+   },
+   "tags": {
+    "highway": "service",
+    "is_in:city": "București",
+    "lane_markings": "no",
+    "lit": "yes",
+    "maxspeed": "RO:urban",
+    "name": "Aleea Mozaicului",
+    "service": "parking_aisle",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 262819839,
+   "center": {
+    "lat": 44.437331,
+    "lon": 26.1599233
+   },
+   "tags": {
+    "highway": "service",
+    "is_in:city": "București",
+    "lit": "yes",
+    "maxspeed": "RO:urban",
+    "name": "Aleea Mozaicului",
+    "service": "parking_aisle",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 661288018,
+   "center": {
+    "lat": 44.4382423,
+    "lon": 26.1596545
+   },
+   "tags": {
+    "highway": "residential",
+    "is_in:city": "București",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Strada Mozaicului",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 661301419,
+   "center": {
+    "lat": 44.437269,
+    "lon": 26.1596133
+   },
+   "tags": {
+    "highway": "service",
+    "is_in:city": "București",
+    "lane_markings": "no",
+    "lit": "yes",
+    "maxspeed": "RO:urban",
+    "name": "Aleea Mozaicului",
+    "service": "parking_aisle",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 922958574,
+   "center": {
+    "lat": 44.5307837,
+    "lon": 26.1687313
+   },
+   "tags": {
+    "area": "yes",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "way",
+   "id": 922958575,
+   "center": {
+    "lat": 44.5317732,
+    "lon": 26.17008
+   },
+   "tags": {
+    "area": "yes",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "way",
+   "id": 933435140,
+   "center": {
+    "lat": 47.0671659,
+    "lon": 28.7624068
+   },
+   "tags": {
+    "landuse": "industrial",
+    "name": "Mozaic-Grup"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1190007605,
+   "center": {
+    "lat": 44.4909655,
+    "lon": 26.0598681
+   },
+   "tags": {
+    "area": "yes",
+    "artwork_type": "graffiti",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1320668589,
+   "center": {
+    "lat": 44.4380578,
+    "lon": 26.1609465
+   },
+   "tags": {
+    "highway": "residential",
+    "is_in:city": "București",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Strada Mozaicului",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1320741180,
+   "center": {
+    "lat": 44.4378348,
+    "lon": 26.1607867
+   },
+   "tags": {
+    "highway": "residential",
+    "is_in:city": "București",
+    "lane_markings": "no",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Aleea Mozaicului",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1340813467,
+   "center": {
+    "lat": 44.4552473,
+    "lon": 26.0581239
+   },
+   "tags": {
+    "area": "yes",
+    "artwork_type": "painting,_chess,_street_dance,_modern_dance,_acting,_balet",
+    "level": "2",
+    "name": "Atelierele Micul Artist",
+    "short_name": "OCC",
+    "tourism": "artwork",
+    "website": "https://www.ateliereocc.ro/ateliere/"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1410034830,
+   "center": {
+    "lat": 44.4447203,
+    "lon": 26.1024627
+   },
+   "tags": {
+    "artwork_type": "mural",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1430836993,
+   "center": {
+    "lat": 44.4089633,
+    "lon": 26.1105487
+   },
+   "tags": {
+    "area": "yes",
+    "artwork_type": "sculpture",
+    "material": "stone",
+    "name": "Mazzo Grosso",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1475438329,
+   "center": {
+    "lat": 44.4176451,
+    "lon": 26.0958461
+   },
+   "tags": {
+    "artist_name": "Adriana Valentina Ivan",
+    "artwork_type": "sculpture",
+    "name": "Obiect Simbol",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1496966333,
+   "center": {
+    "lat": 44.4321312,
+    "lon": 26.0362931
+   },
+   "tags": {
+    "area": "yes",
+    "artwork_type": "graffiti",
+    "name": "Pasajul cu grafitti (Parcul Liniei)",
+    "start_date": "2025-09-12",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1500956459,
+   "center": {
+    "lat": 44.4309524,
+    "lon": 26.0792058
+   },
+   "tags": {
+    "artwork_type": "mural",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1500956460,
+   "center": {
+    "lat": 44.4308815,
+    "lon": 26.0791806
+   },
+   "tags": {
+    "artwork_type": "mural",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1565529102,
+   "center": {
+    "lat": 47.0213914,
+    "lon": 28.8301528
+   },
+   "tags": {
+    "area": "yes",
+    "artwork_type": "sculpture",
+    "name": "Scuarul Onisifor Ghibu",
+    "source": "survey",
+    "tourism": "artwork"
+   }
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "i": "http://www.wikidata.org/entity/Q108262049",
+  "iLabel": "Mozaic Atriumul Aerogării"
+ },
+ {
+  "i": "http://www.wikidata.org/entity/Q108262051",
+  "iLabel": "Mozaic Fațada și hotelul Fabricii de pâine",
+  "c": "Point(28.8766266 46.98388)"
+ },
+ {
+  "i": "http://www.wikidata.org/entity/Q108262052",
+  "iLabel": "Mozaic Fațada farmaciei nr. 43"
+ },
+ {
+  "i": "http://www.wikidata.org/entity/Q108262053",
+  "iLabel": "Mozaic „Arta”",
+  "c": "Point(28.829931013 47.02850563)",
+  "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Opernmosaik%20Chi%C8%99in%C4%83u%2020250406%201.jpg",
+  "adr": "bd. Ștefan cel Mare și Sfânt nr. 152"
+ },
+ {
+  "i": "http://www.wikidata.org/entity/Q108262054",
+  "iLabel": "Mozaic pe fațada laterală a sălii de festivități a sediului Uniunii Scriitorilor",
+  "c": "Point(28.820849608 47.028926936)",
+  "img": "http://commons.wikimedia.org/wiki/Special:FilePath/MD.C.C%20-%20Mozaic%20Fa%C8%9Bada%20lateral%C4%83%20a%20s%C4%83lii%20de%20festivit%C4%83%C8%9Bi%20a%20sediului%20Uniunii%20Scriitorilor%20-%20oct%202021%20-%2002.jpg"
+ },
+ {
+  "i": "http://www.wikidata.org/entity/Q108262056",
+  "iLabel": "Mozaic pe fațada motelului „Struguraș”",
+  "c": "Point(28.772672962 46.98102032)",
+  "img": "http://commons.wikimedia.org/wiki/Special:FilePath/MD.C.C%20-%20Mozaic%20pe%20fa%C8%9Bada%20lateral%C4%83%20a%20motelului%20%E2%80%9EStrugura%C8%99%E2%80%9D%20-%20may%202022%20-%2003.jpg"
+ },
+ {
+  "i": "http://www.wikidata.org/entity/Q108262058",
+  "iLabel": "Mozaic pe fațada laterală a unui imobil",
+  "c": "Point(28.86928 47.00244)",
+  "img": "http://commons.wikimedia.org/wiki/Special:FilePath/MD.C.C%20-%20str.%20Munce%C8%99ti%2C%20162%20-%20Mozaic%20S%20-%20sep%202022%20-%2008.jpg"
+ },
+ {
+  "i": "http://www.wikidata.org/entity/Q108262060",
+  "iLabel": "Mozaic pe fațada școlii de Arte „A. Stârcea”",
+  "c": "Point(28.848755638 46.988867507)",
+  "img": "http://commons.wikimedia.org/wiki/Special:FilePath/MD.C.C%20-%20Mozaic%20Fa%C8%9Bada%20%C8%99colii%20de%20Arte%20%E2%80%9EA.%20St%C3%A2rcea%E2%80%9D%20-%20oct%202021%20-%2004.jpg"
+ },
+ {
+  "i": "http://www.wikidata.org/entity/Q108262061",
+  "iLabel": "Mozaic Holul Universității de Medicină „N. Testemițanu”",
+  "c": "Point(28.817685889 47.033882558)",
+  "img": "http://commons.wikimedia.org/wiki/Special:FilePath/MD.C.C%20-%20Mozaic%20Holul%20Universit%C4%83%C8%9Bii%20de%20Medicin%C4%83%20%E2%80%9EN.%20Testemi%C8%9Banu%E2%80%9D%20-%20sep%202023%20-%2002.jpg"
+ },
+ {
+  "i": "http://www.wikidata.org/entity/Q108262062",
+  "iLabel": "Mozaic Interiorul autogării",
+  "c": "Point(28.84564855 47.0191277)",
+  "img": "http://commons.wikimedia.org/wiki/Special:FilePath/MD.C.C%20-%20Mozaic%20Interiorul%20autog%C4%83rii%20-%20sep%202022%20-%2001.jpg"
+ },
+ {
+  "i": "http://www.wikidata.org/entity/Q108262063",
+  "iLabel": "Mozaic Holul Universității de Stat"
+ }
+]

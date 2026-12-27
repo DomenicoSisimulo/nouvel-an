@@ -1,0 +1,733 @@
+{
+ "Strada 31 August 1989 98, Chișinău, Moldova": [
+  {
+   "lat": "47.0288434",
+   "lon": "28.8208152",
+   "display_name": "Moldovian Writers Union, 98, Strada 31 August 1989, Chișinău, sectorul Buiucani, Municipiul Chișinău, MD-2004, Moldova",
+   "category": "building",
+   "type": "yes",
+   "osm_type": "relation",
+   "osm_id": 21956753
+  },
+  {
+   "lat": "47.0280013",
+   "lon": "28.8195247",
+   "display_name": "Terasa Luna, 98, Strada 31 August 1989, Chișinău, sectorul Buiucani, Municipiul Chișinău, MD-2004, Moldova",
+   "category": "amenity",
+   "type": "cafe",
+   "osm_type": "node",
+   "osm_id": 14417058611
+  },
+  {
+   "lat": "47.0288378",
+   "lon": "28.8207482",
+   "display_name": "Uniunea Scriitorilor din Moldova, 98, Strada 31 August 1989, Chișinău, sectorul Buiucani, Municipiul Chișinău, MD-2004, Moldova",
+   "category": "office",
+   "type": "union",
+   "osm_type": "node",
+   "osm_id": 6544178477
+  }
+ ],
+ "Uniunea Scriitorilor din Moldova, Chișinău, Moldova": [
+  {
+   "lat": "47.0288378",
+   "lon": "28.8207482",
+   "display_name": "Uniunea Scriitorilor din Moldova, 98, Strada 31 August 1989, Chișinău, sectorul Buiucani, Municipiul Chișinău, MD-2004, Moldova",
+   "category": "office",
+   "type": "union",
+   "osm_type": "node",
+   "osm_id": 6544178477
+  }
+ ],
+ "Șoseaua Hâncești 230, Chișinău, Moldova": [
+  {
+   "lat": "46.9812154",
+   "lon": "28.7726496",
+   "display_name": "230, Șoseaua Hâncești, Chișinău, sectorul Centru, Municipiul Chișinău, MD-2070, Moldova",
+   "category": "building",
+   "type": "commercial",
+   "osm_type": "way",
+   "osm_id": 137336353
+  },
+  {
+   "lat": "46.9818796",
+   "lon": "28.7725481",
+   "display_name": "230, Șoseaua Hâncești, Chișinău, sectorul Centru, Municipiul Chișinău, MD-2070, Moldova",
+   "category": "building",
+   "type": "dormitory",
+   "osm_type": "way",
+   "osm_id": 137336365
+  },
+  {
+   "lat": "46.9825282",
+   "lon": "28.7737682",
+   "display_name": "Spălătorie Auto & TIR, 230, Șoseaua Hâncești, Chișinău, sectorul Centru, Municipiul Chișinău, MD-2070, Moldova",
+   "category": "amenity",
+   "type": "car_wash",
+   "osm_type": "node",
+   "osm_id": 9283350573
+  }
+ ],
+ "Bulevardul Ștefan cel Mare și Sfânt 152, Chișinău, Moldova": [
+  {
+   "lat": "47.0278898",
+   "lon": "28.8302194",
+   "display_name": "Teatrul Național de Operă și Balet „Maria Bieșu”, 152, Bulevardul Ștefan cel Mare și Sfânt, Chișinău, sectorul Buiucani, Municipiul Chișinău, MD-2012, Moldova",
+   "category": "amenity",
+   "type": "theatre",
+   "osm_type": "way",
+   "osm_id": 25525257
+  },
+  {
+   "lat": "47.0274033",
+   "lon": "28.8299714",
+   "display_name": "Casele, 152, Bulevardul Ștefan cel Mare și Sfânt, Chișinău, sectorul Buiucani, Municipiul Chișinău, MD-2073, Moldova",
+   "category": "shop",
+   "type": "ticket",
+   "osm_type": "node",
+   "osm_id": 4560587443
+  },
+  {
+   "lat": "47.0280410",
+   "lon": "28.8296509",
+   "display_name": "Andy's Pizza, 152, Bulevardul Ștefan cel Mare și Sfânt, Chișinău, sectorul Buiucani, Municipiul Chișinău, MD-2012, Moldova",
+   "category": "amenity",
+   "type": "restaurant",
+   "osm_type": "node",
+   "osm_id": 285986498
+  }
+ ],
+ "Strada Matei Millo 9/3, Chișinău, Moldova": [
+  {
+   "lat": "46.9888621",
+   "lon": "28.8480542",
+   "display_name": "Școala de Arte „Alexei Stârcea”, 9/3, Strada Matei Milo, Botanica de Jos, Chișinău, sectorul Botanica, Municipiul Chișinău, MD-2043, Moldova",
+   "category": "building",
+   "type": "school",
+   "osm_type": "way",
+   "osm_id": 79081662
+  }
+ ],
+ "Strada Muncești 162A, Chișinău, Moldova": [
+  {
+   "lat": "46.9111381",
+   "lon": "28.9596888",
+   "display_name": "Strada Muncești, Sîngera, Municipiul Chișinău, MD-2091, Moldova",
+   "category": "highway",
+   "type": "living_street",
+   "osm_type": "way",
+   "osm_id": 59619747
+  },
+  {
+   "lat": "46.9162967",
+   "lon": "28.8330917",
+   "display_name": "Strada Muncești, Brăila, Băcioi, Municipiul Chișinău, MD-6822, Moldova",
+   "category": "highway",
+   "type": "living_street",
+   "osm_type": "way",
+   "osm_id": 59536429
+  },
+  {
+   "lat": "46.9121798",
+   "lon": "28.8974986",
+   "display_name": "Strada Muncești, Hlobeni, Băcioi, Municipiul Chișinău, MD-6812, Moldova",
+   "category": "highway",
+   "type": "living_street",
+   "osm_type": "way",
+   "osm_id": 976010419
+  }
+ ],
+ "Strada Tighina 65, Chișinău, Moldova": [
+  {
+   "lat": "47.0201586",
+   "lon": "28.8459842",
+   "display_name": "65, Strada Tighina, Caucaz, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2001, Moldova",
+   "category": "building",
+   "type": "yes",
+   "osm_type": "way",
+   "osm_id": 67804524
+  },
+  {
+   "lat": "47.0209128",
+   "lon": "28.8453598",
+   "display_name": "65, Strada Tighina, Caucaz, Chișinău, Centrul Istoric, Municipiul Chișinău, MD-2001, Moldova",
+   "category": "building",
+   "type": "yes",
+   "osm_type": "way",
+   "osm_id": 67804501
+  },
+  {
+   "lat": "47.0204840",
+   "lon": "28.8454026",
+   "display_name": "Maalex, 65, Strada Tighina, Caucaz, Chișinău, Centrul Istoric, Municipiul Chișinău, MD-2001, Moldova",
+   "category": "shop",
+   "type": "clothes",
+   "osm_type": "node",
+   "osm_id": 9981465099
+  }
+ ],
+ "Bulevardul Dacia 39, Chișinău, Moldova": [
+  {
+   "lat": "46.9834399",
+   "lon": "28.8636759",
+   "display_name": "UTM blocul 9, 39, Bulevardul Dacia, Botanica de Sus, Chișinău, sectorul Botanica, Municipiul Chișinău, MD-2060, Moldova",
+   "category": "building",
+   "type": "yes",
+   "osm_type": "relation",
+   "osm_id": 6676039
+  },
+  {
+   "lat": "46.9834330",
+   "lon": "28.8641168",
+   "display_name": "39, Bulevardul Dacia, Botanica de Sus, Chișinău, sectorul Botanica, Municipiul Chișinău, MD-2060, Moldova",
+   "category": "place",
+   "type": "house",
+   "osm_type": "node",
+   "osm_id": 12954533178
+  }
+ ],
+ "Bulevardul Dacia 41, Chișinău, Moldova": [
+  {
+   "lat": "46.9827985",
+   "lon": "28.8645653",
+   "display_name": "UTM blocul 10, 41, Bulevardul Dacia, Botanica de Sus, Chișinău, sectorul Botanica, Municipiul Chișinău, MD-2060, Moldova",
+   "category": "building",
+   "type": "yes",
+   "osm_type": "relation",
+   "osm_id": 6676038
+  },
+  {
+   "lat": "46.9828093",
+   "lon": "28.8649911",
+   "display_name": "41, Bulevardul Dacia, Botanica de Sus, Chișinău, sectorul Botanica, Municipiul Chișinău, MD-2060, Moldova",
+   "category": "place",
+   "type": "house",
+   "osm_type": "node",
+   "osm_id": 12954529614
+  }
+ ],
+ "Strada Vasile Lupu 18, Chișinău, Moldova": [
+  {
+   "lat": "47.0223237",
+   "lon": "28.8046659",
+   "display_name": "Centrul de Instruire „Moldelectrica”, 18, Strada Vasile Lupu, Vovințeni, Chișinău, sectorul Buiucani, Municipiul Chișinău, MD-2008, Moldova",
+   "category": "office",
+   "type": "yes",
+   "osm_type": "way",
+   "osm_id": 31482318
+  },
+  {
+   "lat": "47.0224194",
+   "lon": "28.8043269",
+   "display_name": "18, Strada Vasile Lupu, Vovințeni, Chișinău, sectorul Buiucani, Municipiul Chișinău, MD-2008, Moldova",
+   "category": "building",
+   "type": "yes",
+   "osm_type": "way",
+   "osm_id": 907487482
+  },
+  {
+   "lat": "47.0222110",
+   "lon": "28.8047220",
+   "display_name": "Agenția Teritorială Centru a Companiei Naționale de Asigurări în Medicină (CNAM), 18, Strada Vasile Lupu, Vovințeni, Chișinău, sectorul Buiucani, Municipiul Chișinău, MD-2008, Moldova",
+   "category": "office",
+   "type": "government",
+   "osm_type": "node",
+   "osm_id": 8402455321
+  }
+ ],
+ "Strada Tudor Vladimirescu 6, Chișinău, Moldova": [
+  {
+   "lat": "47.0327792",
+   "lon": "28.8633544",
+   "display_name": "6, Strada Tudor Vladimirescu, Rîșcanii de Jos, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2024, Moldova",
+   "category": "building",
+   "type": "office",
+   "osm_type": "relation",
+   "osm_id": 13814838
+  },
+  {
+   "lat": "47.0318989",
+   "lon": "28.8642390",
+   "display_name": "6, Strada Tudor Vladimirescu, Rîșcanii de Jos, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2024, Moldova",
+   "category": "building",
+   "type": "industrial",
+   "osm_type": "relation",
+   "osm_id": 13814837
+  },
+  {
+   "lat": "47.0320370",
+   "lon": "28.8638279",
+   "display_name": "6, Strada Tudor Vladimirescu, Rîșcanii de Jos, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2024, Moldova",
+   "category": "building",
+   "type": "yes",
+   "osm_type": "way",
+   "osm_id": 1032615611
+  }
+ ],
+ "Strada Mitropolit Varlaam 58, Chișinău, Moldova": [
+  {
+   "lat": "47.0198518",
+   "lon": "28.8440576",
+   "display_name": "58, Strada Mitropolit Varlaam, Caucaz, Chișinău, sectorul Centru, Municipiul Chișinău, MD-2001, Moldova",
+   "category": "building",
+   "type": "yes",
+   "osm_type": "way",
+   "osm_id": 696854709
+  },
+  {
+   "lat": "47.0193033",
+   "lon": "28.8453528",
+   "display_name": "Autogara Centrală, 58, Strada Mitropolit Varlaam, Caucaz, Chișinău, sectorul Centru, Municipiul Chișinău, MD-2001, Moldova",
+   "category": "building",
+   "type": "yes",
+   "osm_type": "way",
+   "osm_id": 25195876
+  },
+  {
+   "lat": "47.0194995",
+   "lon": "28.8448340",
+   "display_name": "58, Strada Mitropolit Varlaam, Caucaz, Chișinău, sectorul Centru, Municipiul Chișinău, MD-2001, Moldova",
+   "category": "building",
+   "type": "retail",
+   "osm_type": "way",
+   "osm_id": 1087905630
+  }
+ ],
+ "Liceul Teoretic Nicolae Gogol, Chișinău, Moldova": [],
+ "Liceul Nicolae Sulac, Chișinău, Moldova": [
+  {
+   "lat": "46.9890388",
+   "lon": "28.8252012",
+   "display_name": "Liceul Teoretic cu Profil de Arte „Nicolae Sulac”, 108, Strada Grenoble, Telecentru, Chișinău, sectorul Centru, Municipiul Chișinău, MD-2019, Moldova",
+   "category": "amenity",
+   "type": "school",
+   "osm_type": "relation",
+   "osm_id": 13403132
+  },
+  {
+   "lat": "46.9891983",
+   "lon": "28.8245552",
+   "display_name": "Liceul Teoretic cu Profil de Arte ,,Nicolae Sulac\", 108, Strada Grenoble, Telecentru, Chișinău, sectorul Centru, Municipiul Chișinău, MD-2019, Moldova",
+   "category": "building",
+   "type": "school",
+   "osm_type": "way",
+   "osm_id": 32037704
+  }
+ ],
+ "Centrul Mamei și Copilului, Chișinău, Moldova": [],
+ "Strada Matei Basarab 7/2, Chișinău, Moldova": [
+  {
+   "lat": "47.0548860",
+   "lon": "28.8704810",
+   "display_name": "7/2, Strada Matei Basarab, Rîșcanii de Sus, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2045, Moldova",
+   "category": "building",
+   "type": "apartments",
+   "osm_type": "way",
+   "osm_id": 41852677
+  },
+  {
+   "lat": "47.0548860",
+   "lon": "28.8704814",
+   "display_name": "7/2, Strada Matei Basarab, Rîșcanii de Sus, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2045, Moldova",
+   "category": "place",
+   "type": "house",
+   "osm_type": "node",
+   "osm_id": 12954506830
+  }
+ ],
+ "Strada Alecu Russo 20, Chișinău, Moldova": [
+  {
+   "lat": "47.0377795",
+   "lon": "28.8849448",
+   "display_name": "ShopLandia, 20, Strada Alecu Russo, Chișinău, sectorul Ciocana, Municipiul Chișinău, MD-2044, Moldova",
+   "category": "shop",
+   "type": "mall",
+   "osm_type": "way",
+   "osm_id": 104113872
+  },
+  {
+   "lat": "47.0380169",
+   "lon": "28.8845481",
+   "display_name": "Dulcinella, 20, Strada Alecu Russo, Chișinău, sectorul Ciocana, Municipiul Chișinău, MD-2044, Moldova",
+   "category": "shop",
+   "type": "confectionery",
+   "osm_type": "node",
+   "osm_id": 5265563639
+  },
+  {
+   "lat": "47.0378364",
+   "lon": "28.8849041",
+   "display_name": "Faberlic, 20, Strada Alecu Russo, Chișinău, sectorul Ciocana, Municipiul Chișinău, MD-2044, Moldova",
+   "category": "shop",
+   "type": "cosmetics",
+   "osm_type": "node",
+   "osm_id": 7204105285
+  }
+ ],
+ "Strada Kiev 7, Chișinău, Moldova": [
+  {
+   "lat": "47.0429305",
+   "lon": "28.8597742",
+   "display_name": "7, Strada Kiev, Pan-Com, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2068, Moldova",
+   "category": "building",
+   "type": "retail",
+   "osm_type": "way",
+   "osm_id": 1084209581
+  },
+  {
+   "lat": "47.0428692",
+   "lon": "28.8597431",
+   "display_name": "Kaufland, 7, Strada Kiev, Pan-Com, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2068, Moldova",
+   "category": "shop",
+   "type": "supermarket",
+   "osm_type": "node",
+   "osm_id": 10239783211
+  }
+ ],
+ "Centrul de Tineret Iurie Gagarin, Chișinău, Moldova": [],
+ "Bulevardul Iurie Gagarin 10, Chișinău, Moldova": [],
+ "Parcul Valea Trandafirilor, Chișinău, Moldova": [
+  {
+   "lat": "46.9972459",
+   "lon": "28.8408507",
+   "display_name": "Parcul „Valea Trandafirilor”, Municipiul Chișinău, MD-2038, Moldova",
+   "category": "leisure",
+   "type": "park",
+   "osm_type": "relation",
+   "osm_id": 13721147
+  },
+  {
+   "lat": "46.9987393",
+   "lon": "28.8514951",
+   "display_name": "Parcul „Valea Trandafirilor”, Strada Trandafirilor, Botanica de Jos, Chișinău, sectorul Botanica, Municipiul Chișinău, MD-2038, Moldova",
+   "category": "highway",
+   "type": "bus_stop",
+   "osm_type": "node",
+   "osm_id": 4563451499
+  }
+ ],
+ "Teatrul de Vară Valea Trandafirilor, Chișinău, Moldova": [],
+ "Scara Granitelor Valea Morilor, Chișinău, Moldova": [],
+ "Bulevardul Grigore Vieru 20, Chișinău, Moldova": [
+  {
+   "lat": "47.0317159",
+   "lon": "28.8436298",
+   "display_name": "20, Bulevardul Grigore Vieru, Visterniceni, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2005, Moldova",
+   "category": "building",
+   "type": "apartments",
+   "osm_type": "way",
+   "osm_id": 49224172
+  },
+  {
+   "lat": "47.0319076",
+   "lon": "28.8437046",
+   "display_name": "20, Bulevardul Grigore Vieru, Visterniceni, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2005, Moldova",
+   "category": "building",
+   "type": "commercial",
+   "osm_type": "way",
+   "osm_id": 85633061
+  },
+  {
+   "lat": "47.0321403",
+   "lon": "28.8439639",
+   "display_name": "Moldpresa, 20, Bulevardul Grigore Vieru, Visterniceni, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2005, Moldova",
+   "category": "shop",
+   "type": "newsagent",
+   "osm_type": "node",
+   "osm_id": 4117813222
+  }
+ ],
+ "Kentford, Chișinău, Moldova": [
+  {
+   "lat": "47.0372044",
+   "lon": "28.8153493",
+   "display_name": "Kentford, Chișinău, sectorul Buiucani, Municipiul Chișinău, Moldova",
+   "category": "landuse",
+   "type": "retail",
+   "osm_type": "way",
+   "osm_id": 1065885950
+  },
+  {
+   "lat": "47.0374488",
+   "lon": "28.8152826",
+   "display_name": "Kentford, 202, Bulevardul Ștefan cel Mare și Sfânt, Zona Industrială „Sculeanca”, Chișinău, sectorul Buiucani, Municipiul Chișinău, MD-2004, Moldova",
+   "category": "building",
+   "type": "commercial",
+   "osm_type": "way",
+   "osm_id": 117624161
+  }
+ ],
+ "Strada Eugen Doga 4, Chișinău, Moldova": [
+  {
+   "lat": "47.0277806",
+   "lon": "28.8375169",
+   "display_name": "4, Strada Eugen Doga, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2005, Moldova",
+   "category": "building",
+   "type": "yes",
+   "osm_type": "relation",
+   "osm_id": 11764454
+  },
+  {
+   "lat": "47.0277678",
+   "lon": "28.8374842",
+   "display_name": "4, Strada Eugen Doga, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2005, Moldova",
+   "category": "place",
+   "type": "house",
+   "osm_type": "node",
+   "osm_id": 12954531290
+  },
+  {
+   "lat": "47.0277198",
+   "lon": "28.8373760",
+   "display_name": "Biblioteca Evreiască „Ițic Mangher”, 4, Strada Eugen Doga, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2005, Moldova",
+   "category": "amenity",
+   "type": "library",
+   "osm_type": "node",
+   "osm_id": 1061859279
+  }
+ ],
+ "Strada Calea Ieșilor 8, Chișinău, Moldova": [
+  {
+   "lat": "47.0396410",
+   "lon": "28.8036811",
+   "display_name": "Zity Mall, 8, Strada Calea Ieșilor, Sculeanca, Chișinău, sectorul Buiucani, Municipiul Chișinău, MD-2069, Moldova",
+   "category": "shop",
+   "type": "mall",
+   "osm_type": "way",
+   "osm_id": 662349144
+  },
+  {
+   "lat": "47.0396089",
+   "lon": "28.8050696",
+   "display_name": "8, Strada Calea Ieșilor, Sculeanca, Chișinău, sectorul Buiucani, Municipiul Chișinău, MD-2069, Moldova",
+   "category": "building",
+   "type": "yes",
+   "osm_type": "way",
+   "osm_id": 189124262
+  },
+  {
+   "lat": "47.0388150",
+   "lon": "28.8061636",
+   "display_name": "8, Strada Calea Ieșilor, Zona Industrială „Sculeanca”, Chișinău, sectorul Buiucani, Municipiul Chișinău, MD-2069, Moldova",
+   "category": "building",
+   "type": "yes",
+   "osm_type": "way",
+   "osm_id": 956262482
+  }
+ ],
+ "Strada Ion Nistor 16, Chișinău, Moldova": [
+  {
+   "lat": "47.0067418",
+   "lon": "28.8315539",
+   "display_name": "16, Strada Ion Nistor, 40 de ani, Chișinău, sectorul Centru, Municipiul Chișinău, MD-2025, Moldova",
+   "category": "military",
+   "type": "office",
+   "osm_type": "way",
+   "osm_id": 49048275
+  },
+  {
+   "lat": "47.0067313",
+   "lon": "28.8315305",
+   "display_name": "16, Strada Ion Nistor, 40 de ani, Chișinău, sectorul Centru, Municipiul Chișinău, MD-2025, Moldova",
+   "category": "place",
+   "type": "house",
+   "osm_type": "node",
+   "osm_id": 12954526147
+  }
+ ],
+ "Strada Otovasca 27, Chișinău, Moldova": [
+  {
+   "lat": "47.0127861",
+   "lon": "28.8811607",
+   "display_name": "Școala Profesională nr. 10, 27, Strada Otovasca, Otovasca, Chișinău, sectorul Ciocana, Municipiul Chișinău, MD-2023, Moldova",
+   "category": "amenity",
+   "type": "college",
+   "osm_type": "relation",
+   "osm_id": 13901879
+  },
+  {
+   "lat": "47.0132741",
+   "lon": "28.8795312",
+   "display_name": "27, Strada Otovasca, Otovasca, Chișinău, sectorul Ciocana, Municipiul Chișinău, MD-2023, Moldova",
+   "category": "place",
+   "type": "house",
+   "osm_type": "node",
+   "osm_id": 12954504474
+  }
+ ],
+ "Bulevardul Dacia 37, Chișinău, Moldova": [
+  {
+   "lat": "46.9842286",
+   "lon": "28.8618147",
+   "display_name": "37, Bulevardul Dacia, Botanica de Sus, Chișinău, sectorul Botanica, Municipiul Chișinău, MD-2060, Moldova",
+   "category": "building",
+   "type": "yes",
+   "osm_type": "way",
+   "osm_id": 72345519
+  },
+  {
+   "lat": "46.9838612",
+   "lon": "28.8620429",
+   "display_name": "Centrul Municipal de Tineret Botanica, 37, Bulevardul Dacia, Botanica de Sus, Chișinău, sectorul Botanica, Municipiul Chișinău, MD-2060, Moldova",
+   "category": "amenity",
+   "type": "community_centre",
+   "osm_type": "node",
+   "osm_id": 11148451057
+  },
+  {
+   "lat": "46.9842117",
+   "lon": "28.8617915",
+   "display_name": "37, Bulevardul Dacia, Botanica de Sus, Chișinău, sectorul Botanica, Municipiul Chișinău, MD-2060, Moldova",
+   "category": "place",
+   "type": "house",
+   "osm_type": "node",
+   "osm_id": 12954565774
+  }
+ ],
+ "Bulevardul Constantin Negruzzi 7, Chișinău, Moldova": [
+  {
+   "lat": "47.0130729",
+   "lon": "28.8490418",
+   "display_name": "Hotel Chișinău, 7, Bulevardul Constantin Negruzzi, Chișinău, sectorul Centru, Municipiul Chișinău, MD-2001, Moldova",
+   "category": "tourism",
+   "type": "hotel",
+   "osm_type": "relation",
+   "osm_id": 13944317
+  },
+  {
+   "lat": "47.0132116",
+   "lon": "28.8493238",
+   "display_name": "7, Bulevardul Constantin Negruzzi, Caucaz, Chișinău, sectorul Centru, Municipiul Chișinău, MD-2001, Moldova",
+   "category": "place",
+   "type": "house",
+   "osm_type": "node",
+   "osm_id": 12954521487
+  },
+  {
+   "lat": "47.0133756",
+   "lon": "28.8493505",
+   "display_name": "Fornetti, 7, Bulevardul Constantin Negruzzi, Caucaz, Chișinău, sectorul Centru, Municipiul Chișinău, MD-2001, Moldova",
+   "category": "shop",
+   "type": "bakery",
+   "osm_type": "node",
+   "osm_id": 10597021587
+  }
+ ],
+ "Strada Aldea Teodorovici 5, Chișinău, Moldova": [
+  {
+   "lat": "47.0898868",
+   "lon": "28.8316439",
+   "display_name": "5, Strada Doina și Ion Aldea-Teodorovici, Grătiești, Municipiul Chișinău, MD-2093, Moldova",
+   "category": "building",
+   "type": "detached",
+   "osm_type": "way",
+   "osm_id": 163920272
+  },
+  {
+   "lat": "47.0652412",
+   "lon": "29.0136045",
+   "display_name": "5, Strada Doina și Ion Aldea-Teodorovici, Kleiman, Budești, Municipiul Chișinău, MD-4814, Moldova",
+   "category": "place",
+   "type": "house",
+   "osm_type": "node",
+   "osm_id": 12954524738
+  },
+  {
+   "lat": "47.0302317",
+   "lon": "28.7937767",
+   "display_name": "Strada Doina și Ion Aldea-Teodorovici, Flacăra, Chișinău, sectorul Buiucani, Municipiul Chișinău, MD-2064, Moldova",
+   "category": "highway",
+   "type": "residential",
+   "osm_type": "way",
+   "osm_id": 27991365
+  }
+ ],
+ "Strada Miorița 1, Chișinău, Moldova": [
+  {
+   "lat": "46.9946970",
+   "lon": "28.8159166",
+   "display_name": "1, Strada Miorița, Telecentru, Chișinău, sectorul Centru, Municipiul Chișinău, MD-2028, Moldova",
+   "category": "building",
+   "type": "yes",
+   "osm_type": "way",
+   "osm_id": 71733641
+  },
+  {
+   "lat": "46.9978702",
+   "lon": "28.8089812",
+   "display_name": "TeleRadio-Moldova, 1, Strada Miorița, Telecentru, Chișinău, sectorul Centru, Municipiul Chișinău, MD-2028, Moldova",
+   "category": "amenity",
+   "type": "studio",
+   "osm_type": "way",
+   "osm_id": 117808032
+  }
+ ],
+ "Calea Griviței 21, București, România": [
+  {
+   "lat": "44.4440815",
+   "lon": "26.0885340",
+   "display_name": "Institutul de Matematică „Simion Stoilow”, 21, Calea Griviței, Sf. Voievozi, Căderea Bastiliei, Amzei, Sector 1, București, 010702, România",
+   "category": "building",
+   "type": "yes",
+   "osm_type": "way",
+   "osm_id": 75465298
+  }
+ ],
+ "Cinema Favorit, București, România": [
+  {
+   "lat": "44.4252816",
+   "lon": "26.0454225",
+   "display_name": "Cinema Favorit, 24, Drumul Taberei, Sector 6, București, 061386, România",
+   "category": "building",
+   "type": "construction",
+   "osm_type": "way",
+   "osm_id": 32275786
+  }
+ ],
+ "Fântâna Miorița, București, România": [
+  {
+   "lat": "44.4840313",
+   "lon": "26.0762287",
+   "display_name": "Fântâna Miorița, Șoseaua București-Ploiești, Băneasa, Sector 1, București, 013712, România",
+   "category": "amenity",
+   "type": "fountain",
+   "osm_type": "relation",
+   "osm_id": 15615510
+  }
+ ],
+ "Fântâna Zodiac, București, România": [
+  {
+   "lat": "44.4183829",
+   "lon": "26.0951380",
+   "display_name": "Fântâna Zodiac, Piața Libertății, Carol, Sector 4, București, 040545, România",
+   "category": "amenity",
+   "type": "fountain",
+   "osm_type": "way",
+   "osm_id": 244126460
+  }
+ ],
+ "Spitalul Caraiman, București, România": [],
+ "Casa de Cultură a Studenților Grigore Preoteasa, București, România": [],
+ "Muzeul Țăranului Român, București, România": [
+  {
+   "lat": "44.4532512",
+   "lon": "26.0834462",
+   "display_name": "Muzeul Țăranului Român, Bulevardul Ion Mihalache, Căderea Bastiliei, Amzei, Sector 1, București, 011341, România",
+   "category": "highway",
+   "type": "bus_stop",
+   "osm_type": "node",
+   "osm_id": 571383089
+  }
+ ],
+ "Mausoleul din Parcul Carol, București, România": [
+  {
+   "lat": "44.4112326",
+   "lon": "26.0968646",
+   "display_name": "Memorialul Eroilor Neamului, Parterul Central, Carol, Sector 4, București, 040582, România",
+   "category": "tourism",
+   "type": "attraction",
+   "osm_type": "way",
+   "osm_id": 105889107
+  }
+ ]
+}
