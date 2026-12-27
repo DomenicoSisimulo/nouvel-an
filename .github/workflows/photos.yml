@@ -14,7 +14,5 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for step in open commons; do
-            timeout 260 python3 photos/scan.py $step || echo "arret $step" >> photos/out/log.txt
-            git add photos/out && git commit -q -m "Mosaiques : $step" && git push -q || true
-          done
+          python3 photos/final.py
+          git add photos/final && git commit -q -m "Mosaiques : photos choisies" && git push -q
