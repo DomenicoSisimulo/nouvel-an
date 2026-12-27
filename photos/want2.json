@@ -1,0 +1,64 @@
+{
+ "words": {
+  "gag": [
+   "Пахарь Вселенной Кишинёв",
+   "Plowman of the Universe",
+   "Молодёжный центр Гагарина Кишинёв",
+   "Dom Tineretului Gagarin Chișinău",
+   "Chișinău ruin Soviet building",
+   "Chisinau youth palace"
+  ],
+  "circ": [
+   "Circul Globus București",
+   "Circul de Stat București",
+   "State Circus Bucharest",
+   "Bucharest Circus interior"
+  ],
+  "buc2": [
+   "Muzeul Țăranului Român Monetăriei",
+   "Lenin-Stalin museum Bucharest",
+   "Ștefan Constantinescu mozaic",
+   "Muzeul de Istorie a Partidului Comunist Român",
+   "Bucureștii Noi cinema Înfrățirea",
+   "Parcul Bazilescu teatru",
+   "Sala Palatului mosaic",
+   "Hotel Intercontinental Bucharest mosaic",
+   "Politehnica University Bucharest mosaic",
+   "Rectorat Politehnica București",
+   "Poșta Drumul Taberei",
+   "Fundeni hospital mosaic",
+   "Institutul Agronomic București mozaic",
+   "Gara Băneasa mozaic",
+   "Casa Scânteii interior",
+   "Casa Presei Libere interior",
+   "Eroii Revoluției metro",
+   "Tineretului metro station mosaic",
+   "Ștrandul Tineretului București",
+   "Teatrul Ion Creangă București"
+  ],
+  "chi2": [
+   "Muzeul Național de Istorie Chișinău dioramă",
+   "Valea Morilor colonade",
+   "Комсомольское озеро Кишинёв",
+   "Кишинёв колоннада парк",
+   "Chișinău bus stop mosaic",
+   "Leninskiy park Kishinev",
+   "Gara Chișinău 1967",
+   "Вокзал Кишинёв перрон мозаика",
+   "Молдавия гостеприимная панно"
+  ]
+ },
+ "near": {
+  "peas": [
+   44.4549,
+   26.0822,
+   70
+  ],
+  "circus": [
+   44.4587,
+   26.1163,
+   170
+  ]
+ },
+ "titles": []
+}

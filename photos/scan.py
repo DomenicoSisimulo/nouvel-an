@@ -53,7 +53,7 @@ if STEP == 'commons':
         s = [m['title'][9:] for m in (json.loads(b).get('query') or {}).get('categorymembers', [])] if b else []
         tree[c] = s
         for x in s: subcats(x, depth - 1)
-    W = json.load(open(os.path.join(HERE, 'want.json'), encoding='utf8'))
+    W = json.load(open(os.path.join(HERE, 'want2.json'), encoding='utf8'))
     for k, l in W['words'].items():
         for w in l: query({'generator': 'search', 'gsrnamespace': '6', 'gsrsearch': 'filetype:bitmap ' + w, 'gsrlimit': '14'}, k + ': ' + w, 1)
     for k, (la, lo, r) in W['near'].items(): query({'generator': 'search', 'gsrnamespace': '6', 'gsrsearch': f'filetype:bitmap nearcoord:{r}m,{la},{lo}', 'gsrlimit': '50'}, k + ': ici', 1)
@@ -64,7 +64,24 @@ if STEP == 'commons':
     LOG.append('%d avec mosaique' % len(pick)); END = max(END, time.time() + 50)
     def dl(a):
         n, f = a; b = get(re.sub(r'/500px-', '/330px-', f['src'])); f['file'] = None
-        if b and len(b) > 1500: f['file'] = 'u%03d.jpg' % n; open(os.path.join(OUT, f['file']), 'wb').write(b)
+        if b and len(b) > 1500: f['file'] = 'x%03d.jpg' % n; open(os.path.join(OUT, f['file']), 'wb').write(b)
     with ThreadPoolExecutor(3) as ex: list(ex.map(dl, enumerate(pick[:620])))
-    save('files2.json', list(files.values()))
+    save('files4.json', list(files.values()))
+if STEP == 'open':
+    W = json.load(open(os.path.join(HERE, 'open.json'), encoding='utf8')); out = []
+    for q in W:
+        b = get('https://api.openverse.org/v1/images/?' + urllib.parse.urlencode({'q': q, 'page_size': 14, 'license': 'by,by-sa,by-nc,by-nc-sa,cc0,pdm'}), tries=1)
+        if not b: LOG.append('rien : ' + q); break
+        j = json.loads(b); LOG.append('%s : %s' % (q, j.get('result_count')))
+        for r in j.get('results') or []:
+            if r['foreign_landing_url'] in {x['page'] for x in out}: continue
+            lic = {'cc0': 'CC0', 'pdm': 'Public domain'}.get(r['license']) or 'CC ' + r['license'].upper() + ' ' + (r.get('license_version') or '')
+            out.append({'q': q, 'title': 'File:' + (r.get('title') or ''), 'src': r['url'], 'page': r['foreign_landing_url'], 'by': r.get('creator') or '', 'lic': lic, 'licUrl': r.get('license_url') or '', 'desc': ' '.join(t['name'] for t in (r.get('tags') or [])[:14])[:240], 'date': '', 'ow': r.get('width') or 0, 'oh': r.get('height') or 0, 'from': r.get('source'), 'lat': None, 'lon': None})
+        time.sleep(1.2)
+    END = max(END, time.time() + 60)
+    def dl(a):
+        n, f = a; b = get(f['src'], tries=2); f['file'] = None
+        if b and 1500 < len(b) < 9e6: f['file'] = 'w%03d.jpg' % n; open(os.path.join(OUT, f['file']), 'wb').write(b)
+    with ThreadPoolExecutor(3) as ex: list(ex.map(dl, enumerate(out)))
+    save('files3.json', out)
 open(os.path.join(OUT, 'log.txt'), 'a', encoding='utf8').write('== ' + STEP + '\n' + '\n'.join(LOG) + '\n%ds\n' % (time.time() - T0))
