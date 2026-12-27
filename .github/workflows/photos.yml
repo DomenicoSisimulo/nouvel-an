@@ -1,0 +1,20 @@
+# Temporary: looks for freely licensed photos and map positions of the mosaics, once.
+name: Mosaiques
+on:
+  push:
+    branches: [photos]
+permissions:
+  contents: write
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for step in map commons; do
+            timeout 260 python3 photos/scan.py $step || echo "arret $step" >> photos/out/log.txt
+            git add photos/out && git commit -q -m "Mosaiques : $step" && git push -q || true
+          done
