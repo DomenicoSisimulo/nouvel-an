@@ -20,3 +20,7 @@ rien : Chisinau mosaic
 18s 18 fichiers
 18 avec mosaique
 21s
+== commons
+8s 141 fichiers
+141 avec mosaique
+53s
