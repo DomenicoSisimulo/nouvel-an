@@ -14,5 +14,6 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          python3 photos/final.py
-          git add photos/final && git commit -q -m "Mosaiques : photos choisies" && git push -q
+          rm -f photos/out/files4.json
+          timeout 260 python3 photos/scan.py commons
+          git add -A photos/out && git commit -q -m "Mosaiques : derniers essais" && git push -q
